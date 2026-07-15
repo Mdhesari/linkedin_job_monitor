@@ -37,6 +37,7 @@
 
   "_comment_blacklist": "Case-insensitive substring match against the company name. Job is skipped if any entry matches.",
   "blacklisted_companies": [
+    "Mindrift",
     "hackajob",
     "Hire Feed",
     "Haystack",
