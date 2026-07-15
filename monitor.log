@@ -1,0 +1,1651 @@
+[2026-07-13 19:33:10] ============================================================
+[2026-07-13 19:33:10] LinkedIn Job Monitor starting.
+[2026-07-13 19:33:10] Checking 1 URL(s) every 30 minutes.
+[2026-07-13 19:33:10] Press Ctrl+C to stop.
+[2026-07-13 19:33:10] ============================================================
+[2026-07-13 19:33:12] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-13 19:33:24]   found 10 job card(s) on page
+[2026-07-13 19:33:24]   [skip-not-relevant] Online Yoga Eğitmeni / Online Yoga Instructor - Yüksek Maaş @ ÖğretmenBulun
+[2026-07-13 19:33:24]   [skip-not-relevant] Çevre Mühendisi @ Artıçevre Mühendislik Danışmanlık
+[2026-07-13 19:33:24]   [skip-blacklist] Fullstack Engineer (Python+React) @ micro1
+[2026-07-13 19:33:24]   [skip-not-relevant] Tekno Kampüs (Architecht Part Time Öğrenci İstihdam Programı) @ Architecht
+[2026-07-13 19:33:24]   [MATCH] Senior Java Software Engineer @ Gini Talent
+[2026-07-13 19:33:24]   [skip-not-relevant] Data Scientist @ Bigger Games
+[2026-07-13 19:33:24]   [skip-not-relevant] Python Coding Specialist - Freelance AI Trainer Project @ Meridial Marketplace, by Invisible
+[2026-07-13 19:33:24]   [skip-not-relevant] Unity Oyun Geliştirme (Stajyer , Gönüllü) @ Kaznos Studio
+[2026-07-13 19:33:24]   [skip-not-relevant] Makine Mühendisi @ İNŞEL Yapı ve Teknik Donatım Sistemleri Ltd.Şti.
+[2026-07-13 19:33:25]   [MATCH] Software Engineer - Edge AI @ Canonical
+[2026-07-13 19:33:29] Sent 2 Telegram alert(s).
+[2026-07-13 19:33:29] Sleeping for 30 minutes...
+
+[2026-07-13 19:42:39] ============================================================
+[2026-07-13 19:42:39] LinkedIn Job Monitor starting.
+[2026-07-13 19:42:39] Checking 1 URL(s) every 30 minutes.
+[2026-07-13 19:42:39] Press Ctrl+C to stop.
+[2026-07-13 19:42:39] ============================================================
+[2026-07-13 19:42:40] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-13 19:42:51]   found 7 job card(s) on page
+[2026-07-13 19:42:51]   [skip-not-relevant] Online Russian Teacher (Rusça Öğretmeni) - Competitive Pay @ ÖğretmenBulun
+[2026-07-13 19:42:51]   [skip-not-relevant] Senior Web and Graphic Designer @ Donnerstag.ai
+[2026-07-13 19:42:51]   [skip-not-relevant] PHP Geliştirici @ Doctorem International Medikal Sanayi ve Ticaret Ltd. Şti.
+[2026-07-13 19:42:51]   [skip-not-relevant] Design Engineer @ Saga
+[2026-07-13 19:42:53] No new matching jobs this cycle.
+[2026-07-13 19:42:53] Sleeping for 30 minutes...
+
+[2026-07-13 19:44:17] ============================================================
+[2026-07-13 19:44:17] LinkedIn Job Monitor starting.
+[2026-07-13 19:44:17] Checking 1 URL(s) every 30 minutes.
+[2026-07-13 19:44:17] Press Ctrl+C to stop.
+[2026-07-13 19:44:17] ============================================================
+[2026-07-13 19:44:18] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-13 19:44:28]   found 7 job card(s) on page
+[2026-07-13 19:44:28]   [skip-not-relevant] Senior Backend / Platform Engineer @ Documind
+[2026-07-13 19:44:28]   [skip-not-relevant] PHP Developer @ TURK AI
+[2026-07-13 19:44:29] No new matching jobs this cycle.
+[2026-07-13 19:44:29] Sleeping for 30 minutes...
+
+[2026-07-13 20:14:31] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-13 20:14:50]   found 7 job card(s) on page
+[2026-07-13 20:14:52]   [MATCH] Remote Software Engineer (Go) @ Turing
+[2026-07-13 20:14:55] Sent 1 Telegram alert(s).
+[2026-07-13 20:14:55] Sleeping for 30 minutes...
+
+[2026-07-13 20:40:05] ============================================================
+[2026-07-13 20:40:05] LinkedIn Job Monitor starting.
+[2026-07-13 20:40:05] Checking 3 URL(s) every 12 minutes.
+[2026-07-13 20:40:05] Press Ctrl+C to stop.
+[2026-07-13 20:40:05] ============================================================
+[2026-07-13 20:40:07] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-13 20:40:22]   found 7 job card(s) on page
+[2026-07-13 20:40:22]   [skip-not-relevant] Drone Design Engineer - CAD & Prototyping @ OneSec
+[2026-07-13 20:40:24]   [MATCH] Senior Full Stack / Product Engineer @ AdCubes
+[2026-07-13 20:40:24]   [skip-blacklist] Remote LLM Agentic Trainer - Programmer @ Turing
+[2026-07-13 20:40:24]   [skip-not-relevant] Matematik Öğretmeni - Maths Tutor @ ÖğretmenBulun
+[2026-07-13 20:40:24]   [skip-not-relevant] Artificial Intelligence Engineer @ Viwra
+[2026-07-13 20:40:24] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-13 20:40:38]   found 7 job card(s) on page
+[2026-07-13 20:40:38]   [skip-not-relevant] Tech Lead (Node&React) - Türkiye @ OAK'S LAB
+[2026-07-13 20:40:38]   [skip-not-relevant] Java / Node.js Engineering Team Lead with SAP Experience @ EPAM Systems
+[2026-07-13 20:40:38]   [skip-not-relevant] Coding Specialist (Fluent in Japanese) - Freelance AI Trainer Project @ Meridial Marketplace, by Invisible
+[2026-07-13 20:40:38]   [skip-not-relevant] Senior Backend Engineer @ Dataroid
+[2026-07-13 20:40:39]   [MATCH] Software Engineer, Backend (New Grad) @ Peak
+[2026-07-13 20:40:39]   [skip-not-relevant] Security Engineer @ Crs Soft
+[2026-07-13 20:40:39]   [skip-not-relevant] Senior DevOps Engineer @ Dream Games
+[2026-07-13 20:40:39] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-13 20:40:43] ============================================================
+[2026-07-13 20:40:43] LinkedIn Job Monitor starting.
+[2026-07-13 20:40:43] Checking 3 URL(s) every 14 minutes.
+[2026-07-13 20:40:43] Press Ctrl+C to stop.
+[2026-07-13 20:40:43] ============================================================
+[2026-07-13 20:40:44] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-13 20:40:56]   found 7 job card(s) on page
+[2026-07-13 20:40:57]   [MATCH] Senior Full Stack / Product Engineer @ AdCubes
+[2026-07-13 20:40:57] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-13 20:41:07]   found 7 job card(s) on page
+[2026-07-13 20:41:07]   [skip-not-relevant] Tech Lead (Node&React) - Türkiye @ OAK'S LAB
+[2026-07-13 20:41:07]   [skip-not-relevant] Head of AI @ Skyloop
+[2026-07-13 20:41:07]   [skip-not-relevant] Java / Node.js Engineering Team Lead with SAP Experience @ EPAM Systems
+[2026-07-13 20:41:07]   [skip-not-relevant] Coding Specialist (Fluent in Japanese) - Freelance AI Trainer Project @ Meridial Marketplace, by Invisible
+[2026-07-13 20:41:07]   [skip-not-relevant] Senior Backend Engineer @ Dataroid
+[2026-07-13 20:41:07]   [MATCH] Software Engineer, Backend (New Grad) @ Peak
+[2026-07-13 20:41:07]   [skip-not-relevant] Security Engineer @ Crs Soft
+[2026-07-13 20:41:07] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-13 20:41:17]   found 7 job card(s) on page
+[2026-07-13 20:41:17]   [skip-blacklist] Remote LLM Agentic Trainer - Programmer @ Turing
+[2026-07-13 20:41:17]   [skip-not-relevant] Embedded Systems and Hardware Integration Engineer @ DSS Aerospace
+[2026-07-13 20:41:21] Sent 2 Telegram alert(s).
+[2026-07-13 20:41:21] Sleeping for 16 minutes...
+
+[2026-07-13 20:57:25] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-13 20:57:45]   found 7 job card(s) on page
+[2026-07-13 20:57:45] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-13 20:58:03]   found 7 job card(s) on page
+[2026-07-13 20:58:03]   [skip-not-relevant] Senior SAP CAP Node.js Developer @ EPAM Systems
+[2026-07-13 20:58:04]   [MATCH] Senior Software Engineer, Games @ Peak
+[2026-07-13 20:58:05]   [MATCH] Software Engineer (Fullstack) @ Shipday
+[2026-07-13 20:58:05] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-13 20:58:22]   found 7 job card(s) on page
+[2026-07-13 20:58:22]   [skip-blacklist] Remote Software Engineer - C# @ Turing
+[2026-07-13 20:58:22]   [skip-not-relevant] Computer Vision / Machine Learning Engineer @ DSS Aerospace
+[2026-07-13 20:58:27] Sent 2 Telegram alert(s).
+[2026-07-13 20:58:27] Sleeping for 16 minutes...
+
+[2026-07-13 21:07:01] ============================================================
+[2026-07-13 21:07:01] LinkedIn Job Monitor starting.
+[2026-07-13 21:07:01] Checking 3 URL(s) every 5-20 minutes (random).
+[2026-07-13 21:07:01] Press Ctrl+C to stop.
+[2026-07-13 21:07:01] ============================================================
+[2026-07-13 21:07:02] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-13 21:07:14]   found 13 job card(s) on page
+[2026-07-13 21:07:14]   [skip-not-relevant] UABOS Turkey: IT Manager @ KBR, Inc.
+[2026-07-13 21:07:14]   [skip-not-relevant] Drone Design Engineer - CAD & Prototyping @ OneSec
+[2026-07-13 21:07:14]   [skip-not-relevant] Artificial Intelligence Engineer @ Viwra
+[2026-07-13 21:07:14]   [skip-not-relevant] Game Developer @ Bigger Games
+[2026-07-13 21:07:14] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-13 21:07:24]   found 7 job card(s) on page
+[2026-07-13 21:07:24]   [skip-not-relevant] Coding Specialist (Fluent in Chinese) - Freelance AI Trainer Project @ Meridial Marketplace, by Invisible
+[2026-07-13 21:07:24]   [skip-not-relevant] Senior DevOps Engineer @ Dream Games
+[2026-07-13 21:07:24] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-13 21:07:36]   found 7 job card(s) on page
+[2026-07-13 21:07:36]   [skip-not-relevant] R&D Mechanical Engineer - Wind Tunnel Development @ OneSec
+[2026-07-13 21:07:36]   [skip-not-relevant] Simulation Engineer (NVIDIA Omniverse, Python, Robotics) @ Grid Dynamics
+[2026-07-13 21:07:37] No new matching jobs this cycle.
+[2026-07-13 21:09:15] ============================================================
+[2026-07-13 21:09:15] LinkedIn Job Monitor starting.
+[2026-07-13 21:09:15] Checking 3 URL(s) every 5-20 minutes (random).
+[2026-07-13 21:09:15] Press Ctrl+C to stop.
+[2026-07-13 21:09:15] ============================================================
+[2026-07-13 21:09:16] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-13 21:09:32]   found 7 job card(s) on page
+[2026-07-13 21:09:32] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-13 21:09:42]   found 7 job card(s) on page
+[2026-07-13 21:09:43]   [skip-too-many-applicants] Software Engineer @ NuSEC (200 applicants)
+[2026-07-13 21:09:43]   [skip-not-relevant] Engineering Manager, SAP CAP Node.js @ EPAM Systems
+[2026-07-13 21:09:43] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-13 21:09:52]   found 7 job card(s) on page
+[2026-07-13 21:09:54] No new matching jobs this cycle.
+[2026-07-13 21:09:54] Sleeping for 10.5 minutes...
+
+[2026-07-13 21:20:23] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-13 21:20:37]   found 8 job card(s) on page
+[2026-07-13 21:20:37]   [skip-not-relevant] RF/Mikrodalga Tasarım Mühendisi @ Aselsan
+[2026-07-13 21:20:37] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-13 21:20:50]   found 7 job card(s) on page
+[2026-07-13 21:20:50]   [skip-not-relevant] AWS Cloud Engineer @ CRESSOFT CONSULTANCY LIMITED
+[2026-07-13 21:20:50] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-13 21:21:01]   found 7 job card(s) on page
+[2026-07-13 21:21:01]   [skip-not-relevant] Franchise Partner @ Husse
+[2026-07-13 21:21:01]   [skip-not-relevant] Senior Backend Developer @ Slayz
+[2026-07-13 21:21:03] No new matching jobs this cycle.
+[2026-07-13 21:21:03] Sleeping for 8.4 minutes...
+
+[2026-07-13 21:29:26] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-13 21:29:44]   found 8 job card(s) on page
+[2026-07-13 21:29:45]   [MATCH] Full Stack Developer (Yazılım Geliştirici) @ Optimum Zenith Yapay Zeka & Bilgi Teknolojileri
+[2026-07-13 21:29:45]   [skip-blacklist] Remote Software Engineer (Ruby) @ Turing
+[2026-07-13 21:29:45] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-13 21:29:58]   found 7 job card(s) on page
+[2026-07-13 21:29:58]   [skip-not-relevant] Java Developer @ Innovance Consultancy
+[2026-07-13 21:29:58]   [skip-not-relevant] Senior Specialist, Software Development @ Etiya
+[2026-07-13 21:29:58]   [skip-not-relevant] Senior Test Automation Engineer @ Commencis
+[2026-07-13 21:29:58] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-13 21:30:10]   found 7 job card(s) on page
+[2026-07-13 21:30:13] Sent 1 Telegram alert(s).
+[2026-07-13 21:30:13] Sleeping for 18.3 minutes...
+
+[2026-07-13 21:48:31] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-13 21:48:46]   found 7 job card(s) on page
+[2026-07-13 21:48:46] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-13 21:48:59]   found 7 job card(s) on page
+[2026-07-13 21:48:59]   [skip-not-relevant] Senior Backend Engineer @ Lovie.co
+[2026-07-13 21:48:59]   [skip-not-relevant] React Native Developer @ Fintables
+[2026-07-13 21:49:00]   [skip-too-many-applicants] Full-Stack Product Engineer @ The Flex (200 applicants)
+[2026-07-13 21:49:01]   [skip-too-many-applicants] Full Stack Engineer @ Blueclip (200 applicants)
+[2026-07-13 21:49:02]   [skip-too-many-applicants] Senior Software Engineer with Accounting Experience @ Sezzle (200 applicants)
+[2026-07-13 21:49:03]   [MATCH] Senior Full Stack Engineer - Remote @ YO IT Consulting
+[2026-07-13 21:49:03] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-13 21:49:14]   found 7 job card(s) on page
+[2026-07-13 21:49:17] Sent 1 Telegram alert(s).
+[2026-07-13 21:49:17] Sleeping for 12.3 minutes...
+
+[2026-07-13 21:52:39] ============================================================
+[2026-07-13 21:52:39] LinkedIn Job Monitor starting.
+[2026-07-13 21:52:39] Checking 3 URL(s) every 5-20 minutes (random).
+[2026-07-13 21:52:39] Press Ctrl+C to stop.
+[2026-07-13 21:52:39] ============================================================
+[2026-07-13 21:52:40] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-13 21:52:52]   found 8 job card(s) on page
+[2026-07-13 21:52:52] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-13 21:53:07]   found 7 job card(s) on page
+[2026-07-13 21:53:08]   [skip-too-many-applicants] Full Stack Developer @ PayTR (200 applicants)
+[2026-07-13 21:53:08] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-13 21:53:17]   found 7 job card(s) on page
+[2026-07-13 21:53:17]   [skip-blacklist] Product Manager @ micro1
+[2026-07-13 21:53:17]   [skip-blacklist] AI Construction Operations Specialist @ BruntWork
+[2026-07-13 21:53:19] No new matching jobs this cycle.
+[2026-07-13 21:53:19] Sleeping for 17.1 minutes...
+
+[2026-07-13 22:10:23] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-13 22:10:40]   found 12 job card(s) on page
+[2026-07-13 22:10:40] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-13 22:10:52]   found 7 job card(s) on page
+[2026-07-13 22:10:52]   [skip-not-relevant] Kyrgyz Language Specialist - Freelance AI Trainer Project @ Meridial Marketplace, by Invisible
+[2026-07-13 22:10:52]   [skip-not-relevant] Senior Data Engineer @ Apilex
+[2026-07-13 22:10:52]   [skip-blacklist] Senior Laravel Developer @ Proxify
+[2026-07-13 22:10:52] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-13 22:11:04]   found 7 job card(s) on page
+[2026-07-13 22:11:06] No new matching jobs this cycle.
+[2026-07-13 22:11:06] Sleeping for 9.5 minutes...
+
+[2026-07-13 22:20:43] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-13 22:20:54]   found 7 job card(s) on page
+[2026-07-13 22:20:54] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-13 22:21:03]   found 7 job card(s) on page
+[2026-07-13 22:21:03]   [skip-not-relevant] Korean Voice Actor - Freelance AI Trainer Project @ Meridial Marketplace, by Invisible
+[2026-07-13 22:21:03]   [skip-not-relevant] Back End Developer @ GreenDots ltd
+[2026-07-13 22:21:03]   [skip-not-relevant] Mobile Engineer (Turkey, All Levels) @ Sezzle
+[2026-07-13 22:21:03] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-13 22:21:12]   found 7 job card(s) on page
+[2026-07-13 22:21:12]   [skip-blacklist] Senior Fullstack Developer @ Proxify
+[2026-07-13 22:21:13] No new matching jobs this cycle.
+[2026-07-13 22:21:13] Sleeping for 8.0 minutes...
+
+[2026-07-13 22:29:13] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-13 22:29:24]   found 9 job card(s) on page
+[2026-07-13 22:29:24] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-13 22:29:33]   found 7 job card(s) on page
+[2026-07-13 22:29:33]   [skip-not-relevant] MTS - Member of Technical Staff @ Mundi
+[2026-07-13 22:29:34]   [MATCH] Full-Stack Engineer (JSON Schema Developer) | $42/hr Remote @ Crossing Hurdles
+[2026-07-13 22:29:34] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-13 22:29:49]   found 7 job card(s) on page
+[2026-07-13 22:29:52] Sent 1 Telegram alert(s).
+[2026-07-13 22:29:52] Sleeping for 16.0 minutes...
+
+[2026-07-13 22:45:50] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-13 22:46:02]   found 9 job card(s) on page
+[2026-07-13 22:46:02] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-13 22:46:11]   found 7 job card(s) on page
+[2026-07-13 22:46:11]   [skip-not-relevant] Senior Laravel Developer @ DigiFist
+[2026-07-13 22:46:11]   [skip-not-relevant] Senior Backend Engineer @ Ecoplexus Inc.
+[2026-07-13 22:46:11] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-13 22:46:20]   found 7 job card(s) on page
+[2026-07-13 22:46:20]   [skip-not-relevant] UI UX Designer @ SiiRA
+[2026-07-13 22:46:21] No new matching jobs this cycle.
+[2026-07-13 22:46:21] Sleeping for 8.3 minutes...
+
+[2026-07-13 22:54:42] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-13 22:54:55]   found 13 job card(s) on page
+[2026-07-13 22:54:55]   [skip-not-relevant] Technical Architecture Engineer @ SET Europa
+[2026-07-13 22:54:55]   [skip-not-relevant] Videographer @ Geyik Film
+[2026-07-13 22:54:55]   [skip-not-relevant] Sunucu & Model arıyoruz @ Socialart Ajans
+[2026-07-13 22:54:55]   [skip-too-many-applicants] Software Engineer - OpenStack @ Canonical (200 applicants)
+[2026-07-13 22:54:55] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-13 22:55:04]   found 7 job card(s) on page
+[2026-07-13 22:55:04]   [skip-not-relevant] Generative AI Engineer @ Azberry BV
+[2026-07-13 22:55:04]   [skip-not-relevant] CPQ Developer/ Salesforce Revenue Cloud Advanced Developer @ EPAM Systems
+[2026-07-13 22:55:04] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-13 22:55:13]   found 7 job card(s) on page
+[2026-07-13 22:55:15] No new matching jobs this cycle.
+[2026-07-13 22:55:15] Sleeping for 5.9 minutes...
+
+[2026-07-13 23:01:11] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-13 23:01:21]   found 9 job card(s) on page
+[2026-07-13 23:01:21] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-13 23:01:31]   found 7 job card(s) on page
+[2026-07-13 23:01:31]   [skip-blacklist] Software Engineer - Backend @ Shipday
+[2026-07-13 23:01:31] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-13 23:01:39]   found 7 job card(s) on page
+[2026-07-13 23:01:41] No new matching jobs this cycle.
+[2026-07-13 23:01:41] Sleeping for 16.9 minutes...
+
+[2026-07-13 23:18:33] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-13 23:18:45]   found 7 job card(s) on page
+[2026-07-13 23:18:45] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-13 23:18:54]   found 7 job card(s) on page
+[2026-07-13 23:18:54]   [skip-not-relevant] Coding Specialist (Fluent in Dutch) - Freelance AI Trainer Project @ Meridial Marketplace, by Invisible
+[2026-07-13 23:18:54]   [skip-not-relevant] Senior Mobile Engineer @ Sezzle
+[2026-07-13 23:18:54] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-13 23:19:03]   found 8 job card(s) on page
+[2026-07-13 23:19:03]   [skip-not-relevant] Sales Development Representative @ Remote Growth Partners
+[2026-07-13 23:19:03]   [skip-not-relevant] Diyetisyen @ Metin Akay Clinic
+[2026-07-13 23:19:03]   [skip-not-relevant] Part Time Working Student (IT) @ Siemens
+[2026-07-13 23:19:04] No new matching jobs this cycle.
+[2026-07-13 23:19:04] Sleeping for 9.1 minutes...
+
+[2026-07-13 23:28:11] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-13 23:28:22]   found 10 job card(s) on page
+[2026-07-13 23:28:22]   [skip-not-relevant] Machine Learning Engineer for Large Scale AI Project (Computer Vision) @ OneSec
+[2026-07-13 23:28:22] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-13 23:28:31]   found 7 job card(s) on page
+[2026-07-13 23:28:32]   [skip-too-many-applicants] Software Engineer II with Accounting Experience @ Sezzle (200 applicants)
+[2026-07-13 23:28:32]   [skip-too-many-applicants] Senior Full Stack Developer JS - EdTech @ Paradox EN (200 applicants)
+[2026-07-13 23:28:33] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-13 23:28:42]   found 7 job card(s) on page
+[2026-07-13 23:28:43] No new matching jobs this cycle.
+[2026-07-13 23:28:43] Sleeping for 14.4 minutes...
+
+[2026-07-13 23:43:05] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-13 23:43:17]   found 13 job card(s) on page
+[2026-07-13 23:43:17]   [skip-not-relevant] Grafik Tasarımcı @ Maruderm Laboratoire Dermatologique
+[2026-07-13 23:43:17]   [skip-not-relevant] Psikolog @ Çocukça Bir Akıl Anaokulu
+[2026-07-13 23:43:17] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-13 23:43:27]   found 7 job card(s) on page
+[2026-07-13 23:43:27]   [skip-too-many-applicants] Senior Full-Stack Engineer, AI-Native @ Zaigo (200 applicants)
+[2026-07-13 23:43:27]   [skip-not-relevant] Senior Software Developer @ Enterprise Turkey
+[2026-07-13 23:43:28]   [skip-too-many-applicants] Software Engineer @ The Flex (200 applicants)
+[2026-07-13 23:43:28]   [skip-not-relevant] Junior Backend Engineer @ Fynco Yatırım
+[2026-07-13 23:43:28]   [MATCH] 10x Software Engineer @ Lucidya | لوسيديا
+[2026-07-13 23:43:29]   [skip-too-many-applicants] Principal Frontend Developer @ Roamless (200 applicants)
+[2026-07-13 23:43:30]   [skip-too-many-applicants] Senior Software Engineer @ Midas (200 applicants)
+[2026-07-13 23:43:30] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-13 23:43:39]   found 7 job card(s) on page
+[2026-07-13 23:43:41] Sent 1 Telegram alert(s).
+[2026-07-13 23:43:41] Sleeping for 13.7 minutes...
+
+[2026-07-13 23:57:27] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-13 23:57:38]   found 13 job card(s) on page
+[2026-07-13 23:57:38]   [skip-not-relevant] Yazılım Uzmanı @ Ergün Kimya
+[2026-07-13 23:57:38]   [skip-not-relevant] Videographer @ Argiza Grup
+[2026-07-13 23:57:38]   [skip-not-relevant] Video ve Grafik Tasarım Sorumlusu @ Karma Co.
+[2026-07-13 23:57:38]   [skip-not-relevant] Videographer @ Dukka Medya
+[2026-07-13 23:57:38]   [skip-not-relevant] Psikolog - Psikolojik Danışman Paylaşımlı Ofis @ Güneşim Psikoloji
+[2026-07-13 23:57:38] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-13 23:57:47]   found 7 job card(s) on page
+[2026-07-13 23:57:47]   [skip-not-relevant] Senior Backend Software Developer @ Öneriver
+[2026-07-13 23:57:47] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-13 23:57:56]   found 8 job card(s) on page
+[2026-07-13 23:57:56]   [MATCH] Frontend Developer Intern @ GetQA.io
+[2026-07-13 23:57:56]   [skip-not-relevant] Mechanical Engineer - World Record Drone Project @ OneSec
+[2026-07-13 23:57:59] Sent 1 Telegram alert(s).
+[2026-07-13 23:57:59] Sleeping for 12.8 minutes...
+
+[2026-07-14 00:10:51] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 00:11:03]   found 13 job card(s) on page
+[2026-07-14 00:11:03]   [skip-not-relevant] Mid-Level Graphic Designer @ Siu Digital Tech. Inc.
+[2026-07-14 00:11:03] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 00:11:12]   found 7 job card(s) on page
+[2026-07-14 00:11:12]   [skip-not-relevant] Back End Developer @ Carla
+[2026-07-14 00:11:12]   [skip-not-relevant] Senior Web Growth & Conversion Optimization Specialist @ Turgut Reis Denizcilik Eğitim Kurumu
+[2026-07-14 00:11:12] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 00:11:21]   found 7 job card(s) on page
+[2026-07-14 00:11:22] No new matching jobs this cycle.
+[2026-07-14 00:11:22] Sleeping for 19.2 minutes...
+
+[2026-07-14 00:30:35] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 00:30:51]   found 12 job card(s) on page
+[2026-07-14 00:30:51]   [skip-not-relevant] IT Specialist @ Apilex
+[2026-07-14 00:30:51] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 00:31:05]   found 7 job card(s) on page
+[2026-07-14 00:31:05]   [skip-not-relevant] Senior Backend Engineer @ Apilex
+[2026-07-14 00:31:05]   [skip-not-relevant] Senior Backend Engineer (120.000₺ - 200.000₺) @ Beta.Limited
+[2026-07-14 00:31:05] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 00:31:18]   found 7 job card(s) on page
+[2026-07-14 00:31:18] No new matching jobs this cycle.
+[2026-07-14 00:31:18] Sleeping for 14.1 minutes...
+
+[2026-07-14 00:45:24] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 00:45:41]   found 11 job card(s) on page
+[2026-07-14 00:45:41]   [skip-not-relevant] Geospatial and Mapping Engineer @ DSS Aerospace
+[2026-07-14 00:45:41]   [skip-not-relevant] Senior Graphic Designer @ TP-Link Türkiye
+[2026-07-14 00:45:41] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 00:45:54]   found 7 job card(s) on page
+[2026-07-14 00:45:54]   [skip-not-relevant] Game Developer - New Grad @ Vertigo Games
+[2026-07-14 00:45:54] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 00:46:07]   found 9 job card(s) on page
+[2026-07-14 00:46:07]   [skip-not-relevant] Executive Assistant @ Avsar Construction Development, Inc.
+[2026-07-14 00:46:07] No new matching jobs this cycle.
+[2026-07-14 00:46:07] Sleeping for 7.9 minutes...
+
+[2026-07-14 00:54:00] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 00:54:18]   found 7 job card(s) on page
+[2026-07-14 00:54:18] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 00:54:59]   found 7 job card(s) on page
+[2026-07-14 00:54:59] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 00:55:13]   found 9 job card(s) on page
+[2026-07-14 00:55:14] No new matching jobs this cycle.
+[2026-07-14 00:55:14] Sleeping for 6.1 minutes...
+
+[2026-07-14 01:01:20] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 01:02:04]   found 13 job card(s) on page
+[2026-07-14 01:02:04] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 01:02:23]   found 7 job card(s) on page
+[2026-07-14 01:02:23] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 01:02:37]   found 8 job card(s) on page
+[2026-07-14 01:02:37]   [skip-not-relevant] Grafik Tasarım Uzmanı @ Sample Digital Lab
+[2026-07-14 01:02:38] No new matching jobs this cycle.
+[2026-07-14 01:02:38] Sleeping for 13.3 minutes...
+
+[2026-07-14 01:15:59] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 01:16:16]   found 14 job card(s) on page
+[2026-07-14 01:16:16]   [skip-not-relevant] Zorunlu Stajyer Arıyoruz | Oyun Geliştirme @ TYA DİJİTAL WEB TASARIM
+[2026-07-14 01:16:16] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 01:16:35]   found 7 job card(s) on page
+[2026-07-14 01:16:35]   [skip-not-relevant] Lead/Senior Agentic AI Systems Engineer @ Randstad Türkiye
+[2026-07-14 01:16:37]   [skip-too-many-applicants] AI Software Engineer @ Commencis (200 applicants)
+[2026-07-14 01:16:37] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 01:16:50]   found 8 job card(s) on page
+[2026-07-14 01:16:50] No new matching jobs this cycle.
+[2026-07-14 01:16:50] Sleeping for 6.4 minutes...
+
+[2026-07-14 01:23:17] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 01:23:35]   found 13 job card(s) on page
+[2026-07-14 01:23:35] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 01:23:50]   found 7 job card(s) on page
+[2026-07-14 01:23:50]   [skip-not-relevant] DevOps Engineer @ Crs Soft
+[2026-07-14 01:23:50] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 01:24:03]   found 8 job card(s) on page
+[2026-07-14 01:24:03]   [skip-not-relevant] Senior Product Manager, Payments @ Automattic
+[2026-07-14 01:24:03] No new matching jobs this cycle.
+[2026-07-14 01:24:03] Sleeping for 9.7 minutes...
+
+[2026-07-14 01:33:49] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 01:34:04]   found 13 job card(s) on page
+[2026-07-14 01:34:04]   [skip-not-relevant] Civil Design Engineer (Renewable Energy Projects) @ RES
+[2026-07-14 01:34:04] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 01:34:18]   found 7 job card(s) on page
+[2026-07-14 01:34:18] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 01:34:31]   found 8 job card(s) on page
+[2026-07-14 01:34:31]   [skip-not-relevant] Human Resources Specialist @ Avsar Construction Development, Inc.
+[2026-07-14 01:34:31] No new matching jobs this cycle.
+[2026-07-14 01:34:31] Sleeping for 11.3 minutes...
+
+[2026-07-14 01:45:51] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 01:46:09]   found 13 job card(s) on page
+[2026-07-14 01:46:09]   [skip-not-relevant] Yazılım Uzmanı @ Solviss Software
+[2026-07-14 01:46:09]   [skip-not-relevant] Simulation Engineer (NVIDIA Omniverse, Python, Robotics) @ Grid Dynamics
+[2026-07-14 01:46:09]   [skip-not-relevant] Donanım Uyum Doğrulama Mühendisi @ Aselsan
+[2026-07-14 01:46:09] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 01:46:23]   found 7 job card(s) on page
+[2026-07-14 01:46:23]   [skip-not-relevant] Senior Flutter Developer @ HubX
+[2026-07-14 01:46:23] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 01:46:36]   found 13 job card(s) on page
+[2026-07-14 01:46:36] No new matching jobs this cycle.
+[2026-07-14 01:46:36] Sleeping for 19.3 minutes...
+
+[2026-07-14 02:05:53] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 02:06:09]   found 13 job card(s) on page
+[2026-07-14 02:06:09] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 02:06:23]   found 7 job card(s) on page
+[2026-07-14 02:06:23]   [skip-not-relevant] Mobile Engineer (Türkiye) @ Sezzle
+[2026-07-14 02:06:23]   [skip-not-relevant] Senior Python Engineer @ Accenture
+[2026-07-14 02:06:24]   [skip-too-many-applicants] Full-Stack Engineering Lead @ The Flex (118 applicants)
+[2026-07-14 02:06:24]   [skip-blacklist] Node.Js Developer - Remote @ YO IT Consulting
+[2026-07-14 02:06:25]   [skip-too-many-applicants] Fullstack Cloud Developer (English required/Istanbul located) @ MINDPICKED (200 applicants)
+[2026-07-14 02:06:25] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 02:06:39]   found 13 job card(s) on page
+[2026-07-14 02:06:39]   [skip-not-relevant] Senior Proxmox / Ceph / BGP Infrastructure Engineer @ Blurpx
+[2026-07-14 02:06:39]   [skip-not-relevant] Bölge Alan Sorumlusu (Ziraat Mühendisi/Ziraat Teknikeri) @ Deva Agro Kimya Tarım San ve Tic. A.Ş.
+[2026-07-14 02:06:39]   [skip-not-relevant] Business Immigration Paralegal @ Yildiz Law Firm PLLC
+[2026-07-14 02:06:39]   [skip-not-relevant] EXPERIENCED PARALEGAL FOR IMMIGRATION LAW FIRM @ Kulen Law Firm
+[2026-07-14 02:06:39]   [skip-not-relevant] Tıbbi Tanıtım Temsilcisi (MS) @ Abdi Ibrahim Pharmaceuticals
+[2026-07-14 02:06:39]   [skip-not-relevant] Deep Learning Engineer (computer vision) @ OneSec
+[2026-07-14 02:06:39] No new matching jobs this cycle.
+[2026-07-14 02:06:39] Sleeping for 12.9 minutes...
+
+[2026-07-14 11:43:49] ============================================================
+[2026-07-14 11:43:49] LinkedIn Job Monitor starting.
+[2026-07-14 11:43:49] Checking 3 URL(s) every 5-20 minutes (random).
+[2026-07-14 11:43:49] Press Ctrl+C to stop.
+[2026-07-14 11:43:49] ============================================================
+[2026-07-14 11:43:56] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 11:44:09]   found 7 job card(s) on page
+[2026-07-14 11:44:10]   [MATCH] TypeScript Full Stack Developer (6m Contract) @ Radley James
+[2026-07-14 11:44:10]   [skip-too-many-applicants] Full Stack Developer @ VIRGOSOL (99 applicants)
+[2026-07-14 11:44:10]   [skip-not-relevant] Software Developer @ MAD Parfumeur
+[2026-07-14 11:44:10]   [skip-not-relevant] Denim Designer @ Spring Near East
+[2026-07-14 11:44:10]   [skip-not-relevant] Yazılım Geliştirme Takım Lideri @ MetropolCard
+[2026-07-14 11:44:11]   [skip-too-many-applicants] Full Stack Developer @ Fugo Games (60 applicants)
+[2026-07-14 11:44:12]   [skip-too-many-applicants] Senior Backend Software Engineer @ Doktar Technologies (87 applicants)
+[2026-07-14 11:44:12] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 11:44:21]   found 7 job card(s) on page
+[2026-07-14 11:44:21]   [skip-not-relevant] Backend Engineer (JSON Schema) | $42/hr Remote @ Crossing Hurdles
+[2026-07-14 11:44:22]   [skip-too-many-applicants] Middle Fullstack Engineer @ Orion Innovation Turkey (200 applicants)
+[2026-07-14 11:44:22]   [skip-too-many-applicants] Fullstack Developer (Java&React) @ Amaris Consulting (200 applicants)
+[2026-07-14 11:44:22]   [skip-not-relevant] Flutter Developer @ Accenture
+[2026-07-14 11:44:22]   [skip-not-relevant] Senior Integration Engineer @ EPAM Systems
+[2026-07-14 11:44:22]   [skip-not-relevant] Senior Data Engineer @ bitaksi
+[2026-07-14 11:44:22] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 11:44:31]   found 13 job card(s) on page
+[2026-07-14 11:44:31]   [skip-blacklist] Node.js Developer (Remote) @ Quik Hire Staffing
+[2026-07-14 11:44:32]   [MATCH] Software Engineer — AI Code Ranking @ Alignerr
+[2026-07-14 11:44:32]   [skip-blacklist] Remote Software Engineer (Rust) @ Turing
+[2026-07-14 11:44:36] Sent 2 Telegram alert(s).
+[2026-07-14 11:44:36] Sleeping for 14.4 minutes...
+
+[2026-07-14 11:58:59] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 11:59:16]   found 7 job card(s) on page
+[2026-07-14 11:59:16]   [skip-not-relevant] UI & UX Specialist @ Apilex
+[2026-07-14 11:59:16]   [skip-blacklist] JavaScript Frontend Developer (Remote) @ Quik Hire Staffing
+[2026-07-14 11:59:16] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 11:59:29]   found 7 job card(s) on page
+[2026-07-14 11:59:29]   [skip-not-relevant] Competitive Coder | $65/hr Remote @ Crossing Hurdles
+[2026-07-14 11:59:29]   [skip-not-relevant] iOS Developer @ ING
+[2026-07-14 11:59:29]   [skip-not-relevant] QA Tester (Hybrid) @ Amaris Consulting
+[2026-07-14 11:59:29] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 11:59:42]   found 12 job card(s) on page
+[2026-07-14 11:59:44] No new matching jobs this cycle.
+[2026-07-14 11:59:44] Sleeping for 18.4 minutes...
+
+[2026-07-14 12:18:09] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 12:18:23]   found 12 job card(s) on page
+[2026-07-14 12:18:23]   [skip-not-relevant] Jr. UI / UX Designer @ Neon Apps
+[2026-07-14 12:18:23]   [skip-not-relevant] Senior ML / AI Engineer @ Fair Analytics
+[2026-07-14 12:18:23]   [skip-not-relevant] Senior Tooling Engineer @ Dinex Group
+[2026-07-14 12:18:23] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 12:18:38]   found 7 job card(s) on page
+[2026-07-14 12:18:38]   [skip-not-relevant] Solutions Architect @ CRESSOFT CONSULTANCY LIMITED
+[2026-07-14 12:18:38]   [skip-not-relevant] Senior Game Developer @ Spyke Games
+[2026-07-14 12:18:38] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 12:18:50]   found 14 job card(s) on page
+[2026-07-14 12:18:50]   [skip-not-relevant] Research Engineer - AI search and SEO @ Aurora
+[2026-07-14 12:18:50]   [skip-not-relevant] Technical Support Specialist @ Trio Mobil
+[2026-07-14 12:18:52] No new matching jobs this cycle.
+[2026-07-14 12:18:52] Sleeping for 10.6 minutes...
+
+[2026-07-14 12:29:26] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 12:29:40]   found 7 job card(s) on page
+[2026-07-14 12:29:40] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 12:29:54]   found 7 job card(s) on page
+[2026-07-14 12:29:54]   [skip-not-relevant] Platform Engineer @ CRESSOFT CONSULTANCY LIMITED
+[2026-07-14 12:29:54] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 12:30:06]   found 12 job card(s) on page
+[2026-07-14 12:30:06]   [skip-not-relevant] SEO/GEO Stajyeri @ Dijitalist Marketing
+[2026-07-14 12:30:06]   [skip-not-relevant] Staff DevOps & MLOps Engineer @ Grid Dynamics
+[2026-07-14 12:30:06]   [skip-not-relevant] Senior Lawyer @ CoreX Holding BV
+[2026-07-14 12:30:06]   [skip-not-relevant] Tercüman / Hasta Deneyimi Uzmanı (Almanca ya da İngilizce Konuşan) @ Clineca
+[2026-07-14 12:30:06]   [skip-not-relevant] Senior Backend Engineer @ Discovered MENA
+[2026-07-14 12:30:06]   [skip-blacklist] Jr Game Developer Panda3D - Remote @ YO IT Consulting
+[2026-07-14 12:30:08] No new matching jobs this cycle.
+[2026-07-14 12:30:08] Sleeping for 6.9 minutes...
+
+[2026-07-14 12:37:00] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 12:37:14]   found 7 job card(s) on page
+[2026-07-14 12:37:14]   [skip-not-relevant] Grafik Tasarımcısı @ Türkiye Hentbol Federasyonu
+[2026-07-14 12:37:14]   [skip-not-relevant] Barista @ Esperro
+[2026-07-14 12:37:14] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 12:37:28]   found 7 job card(s) on page
+[2026-07-14 12:37:29]   [MATCH] Senior Full-Stack Java & AI Developer @ Koc Finansman A.S.
+[2026-07-14 12:37:29]   [skip-not-relevant] Cloud Consultant / Senior Consultant @ Deloitte
+[2026-07-14 12:37:29] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 12:37:41]   found 13 job card(s) on page
+[2026-07-14 12:37:45] Sent 1 Telegram alert(s).
+[2026-07-14 12:37:45] Sleeping for 15.2 minutes...
+
+[2026-07-14 12:52:59] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 12:53:16]   found 7 job card(s) on page
+[2026-07-14 12:53:16]   [skip-not-relevant] Senior AI Python Engineer – Life Sciences Domain @ EPAM Systems
+[2026-07-14 12:53:16]   [skip-not-relevant] Staff DevOps & MLOps Engineer @ Grid Dynamics
+[2026-07-14 12:53:16] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 12:53:28]   found 7 job card(s) on page
+[2026-07-14 12:53:28]   [skip-not-relevant] Senior DevOps Engineer-Subsidiary @ Türkiye Emlak Katılım Bankası
+[2026-07-14 12:53:28] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 12:53:41]   found 14 job card(s) on page
+[2026-07-14 12:53:42] No new matching jobs this cycle.
+[2026-07-14 12:53:42] Sleeping for 16.5 minutes...
+
+[2026-07-14 13:10:14] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 13:10:29]   found 13 job card(s) on page
+[2026-07-14 13:10:29]   [skip-not-relevant] Junior Unity Developer @ Udo Games
+[2026-07-14 13:10:29]   [skip-not-relevant] Founding Engineer Intern @ Vivideo
+[2026-07-14 13:10:29]   [skip-not-relevant] PHP Geliştirici @ Vyros Teknoloji
+[2026-07-14 13:10:29] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 13:10:42]   found 7 job card(s) on page
+[2026-07-14 13:10:42]   [skip-not-relevant] Cloudflare Developer, Platform Engineer @ EPAM Systems
+[2026-07-14 13:10:42]   [skip-not-relevant] Solution Architect / Technical Lead @ Accenture
+[2026-07-14 13:10:43]   [skip-too-many-applicants] Lead Software Engineer @ Cavendish Professionals (178 applicants)
+[2026-07-14 13:10:43] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 13:10:56]   found 13 job card(s) on page
+[2026-07-14 13:10:56]   [skip-not-relevant] Software Developer Specialist @ Sürat Kargo
+[2026-07-14 13:10:57] No new matching jobs this cycle.
+[2026-07-14 13:10:57] Sleeping for 7.3 minutes...
+
+[2026-07-14 13:18:17] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 13:18:29]   found 12 job card(s) on page
+[2026-07-14 13:18:29] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 13:18:43]   found 7 job card(s) on page
+[2026-07-14 13:18:43]   [skip-not-relevant] Senior AI Engineer @ Avenga
+[2026-07-14 13:18:43]   [skip-not-relevant] Senior Backend Developer @ Accenture
+[2026-07-14 13:18:43] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 13:18:55]   found 13 job card(s) on page
+[2026-07-14 13:18:57] No new matching jobs this cycle.
+[2026-07-14 13:18:57] Sleeping for 7.0 minutes...
+
+[2026-07-14 13:25:56] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 13:26:13]   found 7 job card(s) on page
+[2026-07-14 13:26:14]   [skip-too-many-applicants] Senior Full Stack ABAP/UI5 Developer @ EPAM Systems (134 applicants)
+[2026-07-14 13:26:14] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 13:26:33]   found 7 job card(s) on page
+[2026-07-14 13:26:33]   [skip-not-relevant] Senior AI Engineer @ EPAM Systems
+[2026-07-14 13:26:33] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 13:26:51]   found 7 job card(s) on page
+[2026-07-14 13:26:51]   [skip-not-relevant] Demi chef @ Zsa Zsa Zsu
+[2026-07-14 13:26:51]   [skip-not-relevant] Freelance Graphic Designer @ Athica Books
+[2026-07-14 13:26:52] No new matching jobs this cycle.
+[2026-07-14 13:26:52] Sleeping for 7.9 minutes...
+
+[2026-07-14 13:34:47] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 13:35:16]   found 7 job card(s) on page
+[2026-07-14 13:35:16] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 13:35:34]   found 7 job card(s) on page
+[2026-07-14 13:35:34] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 13:35:52]   found 13 job card(s) on page
+[2026-07-14 13:35:52]   [skip-not-relevant] Senior Technical Support @ MoneyPay
+[2026-07-14 13:35:53] No new matching jobs this cycle.
+[2026-07-14 13:35:53] Sleeping for 18.8 minutes...
+
+[2026-07-14 13:54:40] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 13:54:59]   found 7 job card(s) on page
+[2026-07-14 13:55:00]   [MATCH] Fullstack Engineer | $80/hr Remote @ Crossing Hurdles
+[2026-07-14 13:55:00]   [skip-not-relevant] Grafiker / Ürün Tasarımcısı @ Ersev Çanta
+[2026-07-14 13:55:00]   [skip-not-relevant] Mobile App Developer @ NativeMinds
+[2026-07-14 13:55:00]   [skip-not-relevant] Sr. Game Artist @ Udo Games
+[2026-07-14 13:55:00]   [skip-not-relevant] Video Tasarım, Grafik Tasarımı, Video Çekimi ve Sosyal Medya Yönetimi @ AKM Clinic
+[2026-07-14 13:55:00] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 13:55:17]   found 7 job card(s) on page
+[2026-07-14 13:55:18]   [skip-too-many-applicants] Full Stack Yazılım Geliştiricisi (AI Platformları & SaaS) @ VELORA DX (200 applicants)
+[2026-07-14 13:55:18] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 13:55:36]   found 13 job card(s) on page
+[2026-07-14 13:55:36]   [skip-blacklist] Fullstack Developer (React/Node.js) (Remote) @ Hired
+[2026-07-14 13:55:36]   [skip-not-relevant] Fizik Tedavi Uzmanı @ Metin Akay Clinic
+[2026-07-14 13:55:40] Sent 1 Telegram alert(s).
+[2026-07-14 13:55:40] Sleeping for 9.2 minutes...
+
+[2026-07-14 14:04:51] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 14:05:08]   found 7 job card(s) on page
+[2026-07-14 14:05:08] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 14:05:26]   found 7 job card(s) on page
+[2026-07-14 14:05:26]   [skip-not-relevant] Senior Payments Engineer — Acquiring & Payment Processing @ Sezzle
+[2026-07-14 14:05:26]   [skip-not-relevant] Senior Java Developer @ Randstad Türkiye
+[2026-07-14 14:05:26]   [skip-not-relevant] Senior Security Engineer - Crypto @ Stack Recruitment
+[2026-07-14 14:05:26] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 14:05:42]   found 7 job card(s) on page
+[2026-07-14 14:05:42]   [skip-not-relevant] Software Quality Assurance Specialist @ adesso Turkey
+[2026-07-14 14:05:42]   [skip-not-relevant] Şoför @ Black Link Group
+[2026-07-14 14:05:43] No new matching jobs this cycle.
+[2026-07-14 14:05:43] Sleeping for 13.4 minutes...
+
+[2026-07-14 14:19:07] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 14:19:26]   found 7 job card(s) on page
+[2026-07-14 14:19:26]   [skip-not-relevant] Project Design Lead @ Premium Concept
+[2026-07-14 14:19:26]   [skip-not-relevant] SAP ABAP Developer with Java @ EPAM Systems
+[2026-07-14 14:19:26] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 14:19:42]   found 7 job card(s) on page
+[2026-07-14 14:19:42]   [skip-not-relevant] Lead AI Engineer @ EPAM Systems
+[2026-07-14 14:19:42]   [skip-not-relevant] Product Application Engineer Euler @ Randstad Türkiye
+[2026-07-14 14:19:42] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 14:19:59]   found 7 job card(s) on page
+[2026-07-14 14:19:59]   [skip-not-relevant] Freelance Auditor – Textile Exchange Standards (GRS, RCS, CCS) @ SCS Global Services
+[2026-07-14 14:20:00] No new matching jobs this cycle.
+[2026-07-14 14:20:00] Sleeping for 8.9 minutes...
+
+[2026-07-14 14:28:56] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 14:29:16]   found 11 job card(s) on page
+[2026-07-14 14:29:16] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 14:29:32]   found 7 job card(s) on page
+[2026-07-14 14:29:32] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 14:29:49]   found 7 job card(s) on page
+[2026-07-14 14:29:49]   [skip-not-relevant] Senior IOS Developer @ TalenTown İnsan Kaynakları - İşe Alım Ajansı
+[2026-07-14 14:29:49]   [skip-not-relevant] Hemşire @ Op. Dr. Ahmet Hakan Kara Muayenehanesi
+[2026-07-14 14:29:51] No new matching jobs this cycle.
+[2026-07-14 14:29:51] Sleeping for 9.9 minutes...
+
+[2026-07-14 14:39:45] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 14:40:05]   found 7 job card(s) on page
+[2026-07-14 14:40:05] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 14:40:24]   found 7 job card(s) on page
+[2026-07-14 14:40:24]   [skip-not-relevant] Yazılım Mimarı @ PayTR
+[2026-07-14 14:40:24] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 14:40:43]   found 13 job card(s) on page
+[2026-07-14 14:40:45] No new matching jobs this cycle.
+[2026-07-14 14:40:45] Sleeping for 8.1 minutes...
+
+[2026-07-14 14:48:50] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 14:49:11]   found 12 job card(s) on page
+[2026-07-14 14:49:11] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 14:49:30]   found 7 job card(s) on page
+[2026-07-14 14:49:30]   [skip-not-relevant] Senior ML Research & Agentic Engineer @ Avenga
+[2026-07-14 14:49:30] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 14:49:49]   found 14 job card(s) on page
+[2026-07-14 14:49:49]   [skip-not-relevant] Freelance Translator @ DentSpa
+[2026-07-14 14:49:51] No new matching jobs this cycle.
+[2026-07-14 14:49:51] Sleeping for 8.0 minutes...
+
+[2026-07-14 14:57:50] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 14:58:08]   found 7 job card(s) on page
+[2026-07-14 14:58:08]   [skip-not-relevant] Sales Representative @ Magnum Ice cream
+[2026-07-14 14:58:08] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 14:58:20]   found 7 job card(s) on page
+[2026-07-14 14:58:20]   [skip-not-relevant] Lead Forward Deployed Engineer @ EPAM Systems
+[2026-07-14 14:58:21]   [skip-too-many-applicants] Software Engineer, AI Platform - Türkiye @ JumpCloud (200 applicants)
+[2026-07-14 14:58:21] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 14:58:32]   found 13 job card(s) on page
+[2026-07-14 14:58:33] No new matching jobs this cycle.
+[2026-07-14 14:58:33] Sleeping for 9.2 minutes...
+
+[2026-07-14 15:07:44] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 15:07:58]   found 7 job card(s) on page
+[2026-07-14 15:07:59]   [MATCH] Expert Software Engineer @ Fineksus
+[2026-07-14 15:07:59]   [skip-not-relevant] Senior React Native & React JS Developer @ TABPAD Pos ve Dijital Menü Sistemleri
+[2026-07-14 15:08:00]   [MATCH] Senior Full Stack Developer (Vue.js, .NET Core, C#) @ Kafein Technology Solutions
+[2026-07-14 15:08:00] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 15:08:13]   found 7 job card(s) on page
+[2026-07-14 15:08:13] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 15:08:25]   found 7 job card(s) on page
+[2026-07-14 15:08:25]   [skip-not-relevant] UI/UX Designer @ Jobgether
+[2026-07-14 15:08:30] Sent 2 Telegram alert(s).
+[2026-07-14 15:08:30] Sleeping for 10.4 minutes...
+
+[2026-07-14 15:18:59] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 15:19:15]   found 7 job card(s) on page
+[2026-07-14 15:19:15] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 15:19:29]   found 7 job card(s) on page
+[2026-07-14 15:19:29] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 15:19:43]   found 10 job card(s) on page
+[2026-07-14 15:19:43] No new matching jobs this cycle.
+[2026-07-14 15:19:43] Sleeping for 19.3 minutes...
+
+[2026-07-14 15:39:03] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 15:39:17]   found 7 job card(s) on page
+[2026-07-14 15:39:17]   [skip-not-relevant] Web Tasarım Yöneticisi @ IPEKYOL GROUP
+[2026-07-14 15:39:17]   [skip-not-relevant] Engineer, Reliability (Reliability Team &amp;#8211; Asab) @ MyPetroCareer.com
+[2026-07-14 15:39:17]   [skip-not-relevant] AI Won't Replace Developers—Developers Who Use AI Will. @ Byte-Sized News
+[2026-07-14 15:39:17]   [skip-not-relevant] Video Grafikçi @ EsteMoon
+[2026-07-14 15:39:17] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 15:39:30]   found 7 job card(s) on page
+[2026-07-14 15:39:30]   [skip-not-relevant] Solution Architect for AI-Native Team @ EPAM Systems
+[2026-07-14 15:39:30] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 15:39:43]   found 10 job card(s) on page
+[2026-07-14 15:39:43]   [skip-not-relevant] Quality DCC Engineer @ Salcomp Plc
+[2026-07-14 15:39:43] No new matching jobs this cycle.
+[2026-07-14 15:39:43] Sleeping for 18.1 minutes...
+
+[2026-07-14 15:57:51] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 15:58:06]   found 7 job card(s) on page
+[2026-07-14 15:58:06]   [skip-not-relevant] MLOps Engineer @ SmartInfo Data Solution
+[2026-07-14 15:58:07]   [MATCH] Frontend Developer (Angular) @ JFORCE
+[2026-07-14 15:58:07]   [skip-not-relevant] Freelance Video Editor @ ADIM
+[2026-07-14 15:58:07]   [skip-not-relevant] Graphic Designer @ BOEMAR Grup
+[2026-07-14 15:58:07] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 15:58:20]   found 7 job card(s) on page
+[2026-07-14 15:58:20]   [skip-not-relevant] Data & AI Chapter Lead Engineer @ ING Hubs Türkiye
+[2026-07-14 15:58:20] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 15:58:32]   found 7 job card(s) on page
+[2026-07-14 15:58:34] Sent 1 Telegram alert(s).
+[2026-07-14 15:58:34] Sleeping for 14.3 minutes...
+
+[2026-07-14 16:12:54] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 16:13:08]   found 7 job card(s) on page
+[2026-07-14 16:13:08] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 16:13:20]   found 7 job card(s) on page
+[2026-07-14 16:13:21]   [skip-too-many-applicants] Software Engineer, Games @ Peak (200 applicants)
+[2026-07-14 16:13:21]   [skip-blacklist] Senior Salesforce Developer @ Proxify
+[2026-07-14 16:13:21]   [skip-blacklist] JavaScript QA Lead - Remote @ YO IT Consulting
+[2026-07-14 16:13:21] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 16:13:33]   found 11 job card(s) on page
+[2026-07-14 16:13:33]   [skip-not-relevant] Grafik Tasarımcı (Freelancer) @ ATC-Mateks
+[2026-07-14 16:13:33] No new matching jobs this cycle.
+[2026-07-14 16:13:33] Sleeping for 10.6 minutes...
+
+[2026-07-14 16:24:10] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 16:24:23]   found 7 job card(s) on page
+[2026-07-14 16:24:23] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 16:24:36]   found 7 job card(s) on page
+[2026-07-14 16:24:36]   [skip-not-relevant] SDET - Software Development Engineer in Test @ Accenture
+[2026-07-14 16:24:36] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 16:24:47]   found 7 job card(s) on page
+[2026-07-14 16:24:47]   [skip-not-relevant] Senior Presales Solution Engineer @ OREDATA
+[2026-07-14 16:24:47]   [skip-not-relevant] Saha Satış Temsilcisi @ CREAMOBILE
+[2026-07-14 16:24:47]   [skip-not-relevant] Özel Eğitim Alan Öğretmeni/Fizyoterapist @ Özel Gülen Çocuklar Özel Eğitim ve Rehabilitasyon Merkezi
+[2026-07-14 16:24:47] No new matching jobs this cycle.
+[2026-07-14 16:24:47] Sleeping for 13.1 minutes...
+
+[2026-07-14 16:37:51] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 16:38:04]   found 7 job card(s) on page
+[2026-07-14 16:38:04]   [skip-not-relevant] Dizayn Mimarı @ ERN Holding
+[2026-07-14 16:38:04]   [skip-not-relevant] AI Trainer - Freelance Data Annotator @ Toloka Annotators
+[2026-07-14 16:38:04] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 16:38:18]   found 7 job card(s) on page
+[2026-07-14 16:38:18]   [skip-not-relevant] Creative Digital Developer, Specialized Product Delivery @ Mastercard
+[2026-07-14 16:38:18] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 16:38:30]   found 7 job card(s) on page
+[2026-07-14 16:38:30] No new matching jobs this cycle.
+[2026-07-14 16:38:30] Sleeping for 13.9 minutes...
+
+[2026-07-14 16:52:26] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 16:52:42]   found 7 job card(s) on page
+[2026-07-14 16:52:43]   [skip-too-many-applicants] Senior Frontend Engineer (React) @ NGAMING (200 applicants)
+[2026-07-14 16:52:43]   [skip-not-relevant] AI Engineer @ BGTS International
+[2026-07-14 16:52:43]   [skip-not-relevant] Yazılım Uzmanı @ 12M Consulting
+[2026-07-14 16:52:44]   [MATCH] Software Engineer @ Virtuagym
+[2026-07-14 16:52:44]   [skip-not-relevant] Level Designer @ Spyke Games
+[2026-07-14 16:52:44]   [skip-not-relevant] Cloud Engineer @ Gunvor Group
+[2026-07-14 16:52:44] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 16:52:57]   found 7 job card(s) on page
+[2026-07-14 16:52:57] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 16:53:09]   found 7 job card(s) on page
+[2026-07-14 16:53:11] Sent 1 Telegram alert(s).
+[2026-07-14 16:53:11] Sleeping for 17.4 minutes...
+
+[2026-07-14 17:10:40] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 17:10:55]   found 7 job card(s) on page
+[2026-07-14 17:10:55] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 17:11:07]   found 7 job card(s) on page
+[2026-07-14 17:11:08]   [skip-too-many-applicants] Full Stack Software Developer @ ICterra Information and Communication Technologies (200 applicants)
+[2026-07-14 17:11:08] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 17:11:20]   found 7 job card(s) on page
+[2026-07-14 17:11:20]   [skip-not-relevant] Creative AI Video Designer @ Blueclip
+[2026-07-14 17:11:21] No new matching jobs this cycle.
+[2026-07-14 17:11:21] Sleeping for 12.7 minutes...
+
+[2026-07-14 17:24:02] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 17:24:17]   found 7 job card(s) on page
+[2026-07-14 17:24:18]   [skip-too-many-applicants] Senior Software Engineer @ Propel (102 applicants)
+[2026-07-14 17:24:18] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 17:24:30]   found 7 job card(s) on page
+[2026-07-14 17:24:30]   [skip-not-relevant] Senior Data Engineer, AI @ EPAM Systems
+[2026-07-14 17:24:30]   [skip-not-relevant] iOS Developer (Hybrid) @ OBSS
+[2026-07-14 17:24:30] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 17:24:48]   found 7 job card(s) on page
+[2026-07-14 17:24:49]   [MATCH] Senior Full Stack Developer @ NewMind AI
+[2026-07-14 17:24:51] Sent 1 Telegram alert(s).
+[2026-07-14 17:24:51] Sleeping for 10.7 minutes...
+
+[2026-07-14 17:35:40] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 17:35:55]   found 7 job card(s) on page
+[2026-07-14 17:35:55]   [skip-not-relevant] Solution Architect Chapter Lead @ ING Hubs Türkiye
+[2026-07-14 17:35:55]   [skip-not-relevant] UI/UX Designer @ Medsien
+[2026-07-14 17:35:55]   [skip-not-relevant] Kurgu @ Mila Yapım Prodüksiyon Post-Prodüksiyon
+[2026-07-14 17:35:55]   [skip-not-relevant] Freelance Annotator (English) - AI Trainer @ Toloka Annotators
+[2026-07-14 17:35:55] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 17:36:08]   found 7 job card(s) on page
+[2026-07-14 17:36:08]   [skip-blacklist] Senior Python AI Engineer @ Proxify
+[2026-07-14 17:36:08] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 17:36:19]   found 7 job card(s) on page
+[2026-07-14 17:36:20] No new matching jobs this cycle.
+[2026-07-14 17:36:20] Sleeping for 13.9 minutes...
+
+[2026-07-14 17:50:18] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 17:50:33]   found 7 job card(s) on page
+[2026-07-14 17:50:33]   [skip-not-relevant] Kalıp Tasarım ve Uygulama Takım Üyesi @ KoçMedical | Bıçakcılar
+[2026-07-14 17:50:33] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 17:50:46]   found 7 job card(s) on page
+[2026-07-14 17:50:46] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 17:50:58]   found 7 job card(s) on page
+[2026-07-14 17:50:58] No new matching jobs this cycle.
+[2026-07-14 17:50:58] Sleeping for 15.8 minutes...
+
+[2026-07-14 18:06:46] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 18:07:01]   found 7 job card(s) on page
+[2026-07-14 18:07:01]   [skip-not-relevant] Veteriner @ Lotus Veteriner Klinigi
+[2026-07-14 18:07:01]   [skip-not-relevant] Python Backend Engineer @ Canaria
+[2026-07-14 18:07:01] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 18:07:13]   found 7 job card(s) on page
+[2026-07-14 18:07:13]   [skip-not-relevant] C++ Software Developer (MES) @ Accenture
+[2026-07-14 18:07:13] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 18:07:25]   found 7 job card(s) on page
+[2026-07-14 18:07:25] No new matching jobs this cycle.
+[2026-07-14 18:07:25] Sleeping for 8.2 minutes...
+
+[2026-07-14 18:15:39] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 18:15:53]   found 7 job card(s) on page
+[2026-07-14 18:15:53]   [skip-not-relevant] Profesyonel Güzellik Uzmanı @ Skadala Consultancy
+[2026-07-14 18:15:53] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 18:16:05]   found 7 job card(s) on page
+[2026-07-14 18:16:05] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 18:16:17]   found 7 job card(s) on page
+[2026-07-14 18:16:17] No new matching jobs this cycle.
+[2026-07-14 18:16:17] Sleeping for 8.7 minutes...
+
+[2026-07-14 18:25:03] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 18:25:19]   found 7 job card(s) on page
+[2026-07-14 18:25:19] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 18:25:32]   found 7 job card(s) on page
+[2026-07-14 18:25:32]   [skip-not-relevant] Senior Quality Assurance Tester @ Guardian Professional
+[2026-07-14 18:25:32]   [skip-not-relevant] Genel Başvuru (Engelli Kadro) @ Innovance Consultancy
+[2026-07-14 18:25:32]   [skip-not-relevant] Atlassian Ürünleri Yönetimi Uzmanı (İstanbul/Ankara) @ Innova
+[2026-07-14 18:25:32] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 18:25:47]   found 7 job card(s) on page
+[2026-07-14 18:25:47]   [skip-not-relevant] Senior Backend Engineer @ Sporty Group
+[2026-07-14 18:25:47]   [skip-not-relevant] DevOps Engineer @ MGS Software
+[2026-07-14 18:25:47] No new matching jobs this cycle.
+[2026-07-14 18:25:47] Sleeping for 7.4 minutes...
+
+[2026-07-14 18:33:13] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 18:33:26]   found 7 job card(s) on page
+[2026-07-14 18:33:26] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 18:33:39]   found 7 job card(s) on page
+[2026-07-14 18:33:39] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 18:33:53]   found 7 job card(s) on page
+[2026-07-14 18:33:53]   [skip-not-relevant] Mimari Çizimci @ Metraj Mühendislik Mimarlık San ve Tic. Ltd. Şti.
+[2026-07-14 18:33:53] No new matching jobs this cycle.
+[2026-07-14 18:33:53] Sleeping for 7.4 minutes...
+
+[2026-07-14 18:41:16] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 18:41:30]   found 7 job card(s) on page
+[2026-07-14 18:41:30]   [skip-not-relevant] Kotlin Coding Specialist - Freelance AI Trainer Project @ Meridial Marketplace, by Invisible
+[2026-07-14 18:41:30] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 18:41:42]   found 7 job card(s) on page
+[2026-07-14 18:41:43]   [skip-too-many-applicants] Senior AI Software Engineer @ Commencis (155 applicants)
+[2026-07-14 18:41:43] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 18:41:54]   found 7 job card(s) on page
+[2026-07-14 18:41:54] No new matching jobs this cycle.
+[2026-07-14 18:41:54] Sleeping for 16.5 minutes...
+
+[2026-07-14 18:58:29] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 18:58:43]   found 7 job card(s) on page
+[2026-07-14 18:58:44]   [skip-too-many-applicants] Senior Fullstack Engineer @ Fundraise Up (200 applicants)
+[2026-07-14 18:58:44]   [skip-not-relevant] Mimar @ Statica Project Engineering
+[2026-07-14 18:58:44] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 18:58:58]   found 7 job card(s) on page
+[2026-07-14 18:58:58]   [skip-too-many-applicants] Software Engineer (Remote) @ Apptribe (200 applicants)
+[2026-07-14 18:58:58]   [skip-blacklist] JavaScript/TypeScript Developer - Remote @ YO IT Consulting
+[2026-07-14 18:58:58]   [skip-not-relevant] Data Architect @ EPAM Systems
+[2026-07-14 18:58:59]   [skip-too-many-applicants] Senior Software Engineer (Contract role) @ VGP JOINT STOCK COMPANY (67 applicants)
+[2026-07-14 18:58:59] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 18:59:13]   found 7 job card(s) on page
+[2026-07-14 18:59:13] No new matching jobs this cycle.
+[2026-07-14 18:59:13] Sleeping for 19.2 minutes...
+
+[2026-07-14 19:18:30] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 19:18:45]   found 7 job card(s) on page
+[2026-07-14 19:18:45] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 19:18:57]   found 7 job card(s) on page
+[2026-07-14 19:18:57]   [skip-not-relevant] DEVELOPER L4 @ Wipro
+[2026-07-14 19:18:57]   [skip-not-relevant] Senior AI Engineer with Databricks @ EPAM Systems
+[2026-07-14 19:18:57] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 19:19:09]   found 7 job card(s) on page
+[2026-07-14 19:19:09] No new matching jobs this cycle.
+[2026-07-14 19:19:09] Sleeping for 16.0 minutes...
+
+[2026-07-14 19:35:11] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 19:35:27]   found 7 job card(s) on page
+[2026-07-14 19:35:27] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 19:35:40]   found 7 job card(s) on page
+[2026-07-14 19:35:40]   [skip-not-relevant] Uyghur Voice Actor - Freelance AI Trainer Project @ Meridial Marketplace, by Invisible
+[2026-07-14 19:35:40]   [skip-not-relevant] DEVELOPER L4 @ Wipro
+[2026-07-14 19:35:40] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 19:35:52]   found 7 job card(s) on page
+[2026-07-14 19:35:52] No new matching jobs this cycle.
+[2026-07-14 19:35:52] Sleeping for 17.1 minutes...
+
+[2026-07-14 19:53:01] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 19:53:17]   found 7 job card(s) on page
+[2026-07-14 19:53:18]   [MATCH] Full Stack Engineer: Retail Media @ Constructor
+[2026-07-14 19:53:18]   [skip-not-relevant] Video Editör Stajyer - Uzun Dönem @ Qreate Dijital E-Ticaret Ajansı
+[2026-07-14 19:53:18]   [skip-not-relevant] Dental Technician Trainer (Part Time) @ Ivoclar
+[2026-07-14 19:53:18]   [skip-not-relevant] Field Service Engineer (Power Quality and Electrification) @ ABB
+[2026-07-14 19:53:18] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 19:53:32]   found 7 job card(s) on page
+[2026-07-14 19:53:32]   [skip-not-relevant] Senior Dynamics CRM Developer (VoC) @ EPAM Systems
+[2026-07-14 19:53:32]   [skip-too-many-applicants] Full Stack Developer @ Innovance Consultancy (200 applicants)
+[2026-07-14 19:53:32] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 19:53:45]   found 7 job card(s) on page
+[2026-07-14 19:53:45] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 19:53:54]   found 7 job card(s) on page
+[2026-07-14 19:53:55]   [MATCH] Sviluppatore front-end | Angular/React @ MatchGuru
+[2026-07-14 19:53:56]   [MATCH] Full-Stack-Engineer @ Echory AI
+[2026-07-14 19:53:57]   [MATCH] Full Stack Engineer @ Founderr
+[2026-07-14 19:53:58]   [MATCH] Fullstack Web-Developer IoT (m/w/d) @ Heatmanager GmbH
+[2026-07-14 19:53:59]   [MATCH] Frontend Developer @ Harrington Starr
+[2026-07-14 19:54:00]   [MATCH] Desarrollador Frontend Angular(B2) @ SEREM Consultoría Empresarial
+[2026-07-14 19:54:00]   [skip-not-relevant] Softwareentwickler (w/m/d) @ Capgemini Engineering
+[2026-07-14 19:54:26] Sent 7 Telegram alert(s).
+[2026-07-14 19:54:26] Sleeping for 16.4 minutes...
+
+[2026-07-14 20:10:49] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 20:11:05]   found 7 job card(s) on page
+[2026-07-14 20:11:05] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 20:11:17]   found 7 job card(s) on page
+[2026-07-14 20:11:17]   [skip-blacklist] Javascript Developer - Remote @ YO IT Consulting
+[2026-07-14 20:11:17]   [skip-not-relevant] Umbundu Language Specialist - Freelance AI Trainer Project @ Meridial Marketplace, by Invisible
+[2026-07-14 20:11:17]   [skip-not-relevant] DEVELOPER L4 @ Wipro
+[2026-07-14 20:11:17] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 20:11:29]   found 7 job card(s) on page
+[2026-07-14 20:11:29]   [skip-not-relevant] UI UX Designer @ SiiRA
+[2026-07-14 20:11:29] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 20:11:39]   found 7 job card(s) on page
+[2026-07-14 20:11:40]   [MATCH] Front End Developer @ Box
+[2026-07-14 20:11:41]   [MATCH] Front End Engineer - PSS @ING Hubs Ro @ ING Hubs Romania
+[2026-07-14 20:11:42]   [MATCH] Senior Full-Stack Developer (node.js, react) @ Tricentis
+[2026-07-14 20:11:43]   [MATCH] Full Stack Web Developer @ Anord Mardix
+[2026-07-14 20:11:51] Sent 4 Telegram alert(s).
+[2026-07-14 20:11:51] Sleeping for 11.3 minutes...
+
+[2026-07-14 20:23:11] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 20:23:26]   found 7 job card(s) on page
+[2026-07-14 20:23:26] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 20:23:39]   found 7 job card(s) on page
+[2026-07-14 20:23:39]   [skip-not-relevant] Mobile Application Developer (React Native) @ Scate AI
+[2026-07-14 20:23:39]   [skip-not-relevant] Senior Security Engineer @ Plexus Resource Solutions
+[2026-07-14 20:23:39] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 20:23:51]   found 7 job card(s) on page
+[2026-07-14 20:23:51] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 20:24:01]   found 7 job card(s) on page
+[2026-07-14 20:24:01]   [MATCH] Senior Frontend Engineer (React.js | TypeScript | AI Products) @ REACH Energy
+[2026-07-14 20:24:04] Sent 1 Telegram alert(s).
+[2026-07-14 20:24:04] Sleeping for 7.5 minutes...
+
+[2026-07-14 20:31:32] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 20:31:46]   found 7 job card(s) on page
+[2026-07-14 20:31:46] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 20:31:59]   found 7 job card(s) on page
+[2026-07-14 20:31:59]   [skip-not-relevant] Senior Backend Developer @ GönderAL Payment Services
+[2026-07-14 20:31:59]   [skip-blacklist] Senior Software Engineer - Remote @ YO IT Consulting
+[2026-07-14 20:31:59] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 20:32:11]   found 7 job card(s) on page
+[2026-07-14 20:32:11] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 20:32:21]   found 7 job card(s) on page
+[2026-07-14 20:32:21]   [skip-not-relevant] Java-Script und UI-Entwickler (m/w/d) @ Finanz Informatik
+[2026-07-14 20:32:21] No new matching jobs this cycle.
+[2026-07-14 20:32:21] Sleeping for 12.2 minutes...
+
+[2026-07-14 20:44:33] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 20:44:48]   found 7 job card(s) on page
+[2026-07-14 20:44:48] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 20:45:01]   found 7 job card(s) on page
+[2026-07-14 20:45:01]   [skip-not-relevant] Lead/Senior Solution Engineer - Turkey @ Parloa
+[2026-07-14 20:45:02]   [skip-too-many-applicants] Software Engineer, Backend @ Peak (200 applicants)
+[2026-07-14 20:45:02] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 20:45:14]   found 7 job card(s) on page
+[2026-07-14 20:45:14]   [skip-not-relevant] Associate Attorney @ MC Law Firm
+[2026-07-14 20:45:14] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 20:45:25]   found 7 job card(s) on page
+[2026-07-14 20:45:25]   [MATCH] Web Developer for Youth Charity - Volunteer @ Magic Club
+[2026-07-14 20:45:26]   [MATCH] Full Stack Developer @ Arcus Search
+[2026-07-14 20:45:27]   [MATCH] Frontend Engineer (m/w/d) @ MediPulse
+[2026-07-14 20:45:27]   [skip-not-relevant] SOFTWARE DEVELOPER @ AWM srl
+[2026-07-14 20:45:33] Sent 3 Telegram alert(s).
+[2026-07-14 20:45:33] Sleeping for 10.0 minutes...
+
+[2026-07-14 20:55:34] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 20:55:49]   found 7 job card(s) on page
+[2026-07-14 20:55:49] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 20:56:02]   found 7 job card(s) on page
+[2026-07-14 20:56:02]   [skip-not-relevant] Staff AI Engineer @ Apilex
+[2026-07-14 20:56:02]   [skip-not-relevant] Solutions Architect (Digital Engagement Practice) @ EPAM Systems
+[2026-07-14 20:56:02]   [skip-not-relevant] AI Engineer I (Remote) @ Sezzle
+[2026-07-14 20:56:02] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 20:56:14]   found 7 job card(s) on page
+[2026-07-14 20:56:14] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 20:56:24]   found 7 job card(s) on page
+[2026-07-14 20:56:24]   [skip-not-relevant] SOFTWARE DEVELOPER @ Schnell spa
+[2026-07-14 20:56:25]   [MATCH] Frontend Developer (Angular) @ QUANTEAM - Portugal (RAINBOW PARTNERS Group)
+[2026-07-14 20:56:27] Sent 1 Telegram alert(s).
+[2026-07-14 20:56:27] Sleeping for 18.6 minutes...
+
+[2026-07-14 21:15:05] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 21:15:19]   found 7 job card(s) on page
+[2026-07-14 21:15:19]   [skip-blacklist] Fullstack Engineer (Python+React) @ micro1
+[2026-07-14 21:15:19] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 21:15:32]   found 7 job card(s) on page
+[2026-07-14 21:15:32] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 21:15:44]   found 7 job card(s) on page
+[2026-07-14 21:15:44] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 21:15:54]   found 7 job card(s) on page
+[2026-07-14 21:15:54] No new matching jobs this cycle.
+[2026-07-14 21:15:54] Sleeping for 13.1 minutes...
+
+[2026-07-14 21:29:00] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 21:29:14]   found 7 job card(s) on page
+[2026-07-14 21:29:14] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 21:29:27]   found 7 job card(s) on page
+[2026-07-14 21:29:27] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 21:29:38]   found 7 job card(s) on page
+[2026-07-14 21:29:38] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 21:29:48]   found 7 job card(s) on page
+[2026-07-14 21:29:48]   [skip-not-relevant] Senior CloudOps Engineer @ Wrike
+[2026-07-14 21:29:49]   [MATCH] Software Engineer II - iOS @ Tripadvisor
+[2026-07-14 21:29:50]   [MATCH] Full-Stack Developer (m/w/d) @ YPOG
+[2026-07-14 21:29:51]   [MATCH] Full Stack Software Engineer (C#, JavaScript) @ Vonage
+[2026-07-14 21:29:52]   [MATCH] Software Engineer - Platform Services @ Snowflake
+[2026-07-14 21:29:52]   [skip-not-relevant] RPG Software Developer @ Elmec Informatica
+[2026-07-14 21:29:59] Sent 4 Telegram alert(s).
+[2026-07-14 21:29:59] Sleeping for 7.8 minutes...
+
+[2026-07-14 21:37:51] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 21:38:08]   found 7 job card(s) on page
+[2026-07-14 21:38:08]   [skip-not-relevant] Lead Secondary Engineer @ GE Vernova
+[2026-07-14 21:38:08]   [skip-not-relevant] Mimar Takım Arkadaşları Arıyoruz @ Statica Project Engineering
+[2026-07-14 21:38:08] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 21:38:20]   found 7 job card(s) on page
+[2026-07-14 21:38:20]   [skip-not-relevant] IOS Developer (Hybrid) @ Amaris Consulting
+[2026-07-14 21:38:20] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 21:38:32]   found 7 job card(s) on page
+[2026-07-14 21:38:32] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 21:38:42]   found 7 job card(s) on page
+[2026-07-14 21:38:43]   [MATCH] Frontend Engineer @ Storyblok
+[2026-07-14 21:38:44]   [MATCH] Senior Frontend Developer (React) - Remote Work @ BairesDev
+[2026-07-14 21:38:48] Sent 2 Telegram alert(s).
+[2026-07-14 21:38:48] Sleeping for 13.1 minutes...
+
+[2026-07-14 21:51:56] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 21:52:13]   found 7 job card(s) on page
+[2026-07-14 21:52:14]   [MATCH] Fullstack Developer (React.js / Next.js) @ StartGate
+[2026-07-14 21:52:14] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 21:52:26]   found 7 job card(s) on page
+[2026-07-14 21:52:26]   [skip-not-relevant] QA Automation Engineer - Fully Remote, Turkey Based @ Appier
+[2026-07-14 21:52:26] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 21:52:38]   found 7 job card(s) on page
+[2026-07-14 21:52:38] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 21:52:48]   found 13 job card(s) on page
+[2026-07-14 21:52:49]   [MATCH] Senior Frontend Developer (React) - Remote Work @ BairesDev
+[2026-07-14 21:52:50]   [MATCH] SOFTWARE DEVELOPER | PROGRAMMATORE FULL STACK | SVILUPPATORE BACK END PYTHON @ Techyon
+[2026-07-14 21:52:51]   [MATCH] Full Stack Engineer @ TruNorth LTD
+[2026-07-14 21:52:52]   [MATCH] AI-Augmented Developer (Full Stack) @ ipracujzdalnie.pl
+[2026-07-14 21:53:01] Sent 5 Telegram alert(s).
+[2026-07-14 21:53:01] Sleeping for 14.9 minutes...
+
+[2026-07-14 22:08:02] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 22:08:19]   found 7 job card(s) on page
+[2026-07-14 22:08:19] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 22:08:32]   found 7 job card(s) on page
+[2026-07-14 22:08:34]   [skip-too-many-applicants] Full Stack Engineer @ KriptoK (200 applicants)
+[2026-07-14 22:08:34]   [skip-not-relevant] KIDEMLİ VERİ MERKEZİ ELEKTRİK TASARIM MÜHENDİSİ @ EnergieTech
+[2026-07-14 22:08:34] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 22:08:46]   found 7 job card(s) on page
+[2026-07-14 22:08:46] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 22:09:01]   found 7 job card(s) on page
+[2026-07-14 22:09:01]   [skip-not-relevant] C#.NET-Software-Entwickler:in Handelssysteme Wasserkraft @ illwerke vkw
+[2026-07-14 22:09:02]   [MATCH] Robotics Software Engineer - Grasping @ Intrinsic
+[2026-07-14 22:09:02]   [MATCH] Full Stack Engineer @ restdata
+[2026-07-14 22:09:02]   [skip-not-relevant] Principal Engineer, Nitro System, EC2 @ Amazon Web Services (AWS)
+[2026-07-14 22:09:06] Sent 2 Telegram alert(s).
+[2026-07-14 22:09:06] Sleeping for 9.5 minutes...
+
+[2026-07-14 22:18:39] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 22:18:55]   found 7 job card(s) on page
+[2026-07-14 22:18:55]   [skip-not-relevant] (Senior) Data Engineer @ Impossible Labs
+[2026-07-14 22:18:55]   [skip-not-relevant] Motion & Graphics Design Specialist @ Straumann Group
+[2026-07-14 22:18:55]   [skip-not-relevant] Solution Architect @ ING Wholesale Banking
+[2026-07-14 22:18:55] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 22:19:08]   found 7 job card(s) on page
+[2026-07-14 22:19:08] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 22:19:20]   found 7 job card(s) on page
+[2026-07-14 22:19:20]   [skip-not-relevant] Gönüllü Kampüs Temsilcisi @ PİKAM - Politik ve İktisadi Araştırmalar Merkezi
+[2026-07-14 22:19:21]   [MATCH] Software Engineer - Cloud Images @ Canonical
+[2026-07-14 22:19:21] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 22:19:31]   found 7 job card(s) on page
+[2026-07-14 22:19:32]   [MATCH] Full Stack Developer @ HCLTech
+[2026-07-14 22:19:33]   [MATCH] Software Engineer (Yacto, Linux) @ Capgemini Engineering
+[2026-07-14 22:19:39] Sent 3 Telegram alert(s).
+[2026-07-14 22:19:39] Sleeping for 6.5 minutes...
+
+[2026-07-14 22:26:07] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 22:26:21]   found 7 job card(s) on page
+[2026-07-14 22:26:21] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 22:26:34]   found 7 job card(s) on page
+[2026-07-14 22:26:34]   [skip-not-relevant] Senior SAP UI5 Developer @ EPAM Systems
+[2026-07-14 22:26:34]   [skip-not-relevant] Product Specialist (New Grad) @ Dream Games
+[2026-07-14 22:26:34]   [skip-not-relevant] Developer Advocate 🥑 @ SearchApi
+[2026-07-14 22:26:34] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 22:26:46]   found 7 job card(s) on page
+[2026-07-14 22:26:46]   [skip-not-relevant] Field Service Technician (Motor & Generator) @ ABB
+[2026-07-14 22:26:46] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 22:26:57]   found 7 job card(s) on page
+[2026-07-14 22:26:58]   [MATCH] Senior Full-Stack Software Engineer (Healthcare) @ Catalys
+[2026-07-14 22:26:59]   [MATCH] Full Stack Software-Entwickler (m/w/d) @ Finanz Informatik
+[2026-07-14 22:27:03] Sent 2 Telegram alert(s).
+[2026-07-14 22:27:03] Sleeping for 18.3 minutes...
+
+[2026-07-14 22:45:23] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 22:45:40]   found 7 job card(s) on page
+[2026-07-14 22:45:40]   [skip-not-relevant] Specification Engineer @ Hilti Türkiye
+[2026-07-14 22:45:40] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 22:45:52]   found 7 job card(s) on page
+[2026-07-14 22:45:52]   [skip-not-relevant] Estonian Voice Actor - Freelance AI Trainer Project @ Meridial Marketplace, by Invisible
+[2026-07-14 22:45:52]   [skip-not-relevant] Genesys Solutions Engineer (Genesys Engage & Genesys Cloud) @ Customer Experience Ltd.
+[2026-07-14 22:45:52] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 22:46:04]   found 7 job card(s) on page
+[2026-07-14 22:46:04]   [skip-not-relevant] 🌍 Remote Arabic Telephone Interpreters Needed | Based in Turkey @ glocco®
+[2026-07-14 22:46:04] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 22:46:14]   found 7 job card(s) on page
+[2026-07-14 22:46:15]   [MATCH] Full Stack Engineer (£65k-£75k) at &Dine @ Jack & Jill
+[2026-07-14 22:46:15]   [MATCH] Frontend Software Engineer - Remote @ YO HR Consultancy
+[2026-07-14 22:46:19] Sent 2 Telegram alert(s).
+[2026-07-14 22:46:19] Sleeping for 7.1 minutes...
+
+[2026-07-14 22:53:23] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 22:53:41]   found 7 job card(s) on page
+[2026-07-14 22:53:41]   [skip-not-relevant] Graduate (Year-Round) Intern: Geospatial Data Science Modeling and Analysis @ National Laboratory of the Rockies
+[2026-07-14 22:53:41] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 22:53:54]   found 7 job card(s) on page
+[2026-07-14 22:53:54]   [skip-not-relevant] Competitive Programmer | $65/hr Remote @ Crossing Hurdles
+[2026-07-14 22:53:54] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 22:54:07]   found 7 job card(s) on page
+[2026-07-14 22:54:07] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 22:54:17]   found 7 job card(s) on page
+[2026-07-14 22:54:18]   [MATCH] Frontend Software Engineer - Remote @ YO HR Consultancy
+[2026-07-14 22:54:20] Sent 1 Telegram alert(s).
+[2026-07-14 22:54:20] Sleeping for 13.6 minutes...
+
+[2026-07-14 23:07:55] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 23:08:10]   found 7 job card(s) on page
+[2026-07-14 23:08:10]   [skip-not-relevant] Robotic Startup Specialist @ Medtronic
+[2026-07-14 23:08:10]   [skip-not-relevant] Diş Hekimi @ Veske Diş Kliniği-Veske Dental Clinic
+[2026-07-14 23:08:10] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 23:08:23]   found 7 job card(s) on page
+[2026-07-14 23:08:23]   [skip-not-relevant] Bilgi Teknolojileri Sorumlusu @ ALTINKILIC
+[2026-07-14 23:08:23]   [skip-not-relevant] Senior AI Engineer @ EPAM Systems
+[2026-07-14 23:08:24]   [skip-too-many-applicants] Full Stack Developer @ Accenture (200 applicants)
+[2026-07-14 23:08:24]   [skip-not-relevant] Senior Mobile Engineer (Turkey) @ Sezzle
+[2026-07-14 23:08:24] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 23:08:36]   found 7 job card(s) on page
+[2026-07-14 23:08:36] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 23:08:47]   found 7 job card(s) on page
+[2026-07-14 23:08:47]   [skip-not-relevant] ServiceNow Developer @ Convatec
+[2026-07-14 23:08:48]   [MATCH] Senior Fullstack Engineer @ Clera
+[2026-07-14 23:08:49]   [MATCH] Full Stack Engineer (+ Equity) at cto.new @ Jack & Jill
+[2026-07-14 23:08:53] Sent 2 Telegram alert(s).
+[2026-07-14 23:08:53] Sleeping for 7.4 minutes...
+
+[2026-07-14 23:16:18] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 23:16:32]   found 7 job card(s) on page
+[2026-07-14 23:16:32]   [skip-not-relevant] Language Alignment & Resource Partner (Amharic) - Freelance AI Trainer Project @ Meridial Marketplace, by Invisible
+[2026-07-14 23:16:32] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 23:16:44]   found 7 job card(s) on page
+[2026-07-14 23:16:44]   [skip-not-relevant] Lead AI Agent Developer @ EPAM Systems
+[2026-07-14 23:16:44] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 23:16:57]   found 7 job card(s) on page
+[2026-07-14 23:16:57]   [skip-not-relevant] iOS Developer @ SiiRA
+[2026-07-14 23:16:57] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 23:17:09]   found 7 job card(s) on page
+[2026-07-14 23:17:09]   [skip-not-relevant] Backend Service Engineer - Neuraverse (Mensch) @ NEURA Robotics
+[2026-07-14 23:17:09]   [skip-not-relevant] Backend Entwicklung, ab sofort, remote und FFM (m/w/d) @ emagine
+[2026-07-14 23:17:09] No new matching jobs this cycle.
+[2026-07-14 23:17:09] Sleeping for 17.3 minutes...
+
+[2026-07-14 23:34:29] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 23:34:48]   found 7 job card(s) on page
+[2026-07-14 23:34:48]   [skip-not-relevant] Language Alignment & Resource Partner (Belarusian) - Freelance AI Trainer Project @ Meridial Marketplace, by Invisible
+[2026-07-14 23:34:48]   [skip-not-relevant] Videographer @ Oksijen Medya
+[2026-07-14 23:34:48]   [skip-not-relevant] Motion & Graphics Design Specialist @ Straumann Group
+[2026-07-14 23:34:48] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 23:35:01]   found 7 job card(s) on page
+[2026-07-14 23:35:01]   [skip-blacklist] TypeScript QA Lead - Remote @ YO IT Consulting
+[2026-07-14 23:35:01]   [skip-not-relevant] Python Developer | Remote @ Crossing Hurdles
+[2026-07-14 23:35:01] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 23:35:13]   found 7 job card(s) on page
+[2026-07-14 23:35:13]   [skip-not-relevant] Language Alignment & Resource Partner (Gujarati) - Freelance AI Trainer Project @ Meridial Marketplace, by Invisible
+[2026-07-14 23:35:13] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 23:35:23]   found 7 job card(s) on page
+[2026-07-14 23:35:23]   [skip-not-relevant] Software Developer @ Insight Global
+[2026-07-14 23:35:23]   [skip-not-relevant] Backend Service Engineer - Neuraverse (Mensch) @ NEURA Robotics
+[2026-07-14 23:35:24]   [MATCH] Contract Full Stack Developer (React/PHP/Laravel) @ IT Recruitment Solutions
+[2026-07-14 23:35:24]   [skip-not-relevant] Ausbildungsplatz Fachinformatik – Anwendungsentwicklung 2026 (M/W/D) @ HARMAN International
+[2026-07-14 23:35:27] Sent 1 Telegram alert(s).
+[2026-07-14 23:35:27] Sleeping for 6.2 minutes...
+
+[2026-07-14 23:41:45] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 23:42:04]   found 7 job card(s) on page
+[2026-07-14 23:42:04] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 23:42:16]   found 7 job card(s) on page
+[2026-07-14 23:42:16]   [skip-not-relevant] Python Developer @ Deepinfo
+[2026-07-14 23:42:16] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 23:42:27]   found 7 job card(s) on page
+[2026-07-14 23:42:27]   [skip-not-relevant] Language Alignment & Resource Partner (Icelandic) - Freelance AI Trainer Project @ Meridial Marketplace, by Invisible
+[2026-07-14 23:42:27] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 23:42:38]   found 7 job card(s) on page
+[2026-07-14 23:42:39]   [MATCH] Junior/Mid-Level Fullstack Developer (m/w/d) @ dsb
+[2026-07-14 23:42:39]   [skip-not-relevant] Senior Solutions Development Engineer @ RobCo
+[2026-07-14 23:42:41] Sent 1 Telegram alert(s).
+[2026-07-14 23:42:41] Sleeping for 15.8 minutes...
+
+[2026-07-14 23:58:34] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-14 23:58:53]   found 7 job card(s) on page
+[2026-07-14 23:58:53]   [skip-not-relevant] Vehicle Architecture & DMU Specialist @ Amaris Consulting
+[2026-07-14 23:58:53] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-14 23:59:05]   found 7 job card(s) on page
+[2026-07-14 23:59:05] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 23:59:17]   found 7 job card(s) on page
+[2026-07-14 23:59:17]   [skip-not-relevant] Medical Doctor @ Kyrios HCP Insights Community
+[2026-07-14 23:59:17]   [skip-not-relevant] Mentee Başvurusu - Uluslararası Mentorluk Projesi @ Let's FutureUP
+[2026-07-14 23:59:17]   [skip-not-relevant] Saha Satış Temsilcisi (Sadece Prim Bazlı) @ Arven Digital
+[2026-07-14 23:59:17] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-14 23:59:27]   found 7 job card(s) on page
+[2026-07-14 23:59:27]   [skip-not-relevant] Software Developer @ Employer.com
+[2026-07-14 23:59:28] No new matching jobs this cycle.
+[2026-07-14 23:59:28] Sleeping for 11.6 minutes...
+
+[2026-07-15 11:02:04] ============================================================
+[2026-07-15 11:02:04] LinkedIn Job Monitor starting.
+[2026-07-15 11:02:04] Checking 4 URL(s) every 5-20 minutes (random).
+[2026-07-15 11:02:04] Press Ctrl+C to stop.
+[2026-07-15 11:02:04] ============================================================
+[2026-07-15 11:02:07] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-15 11:02:20]   found 7 job card(s) on page
+[2026-07-15 11:02:20]   [skip-not-relevant] Jr. Mobile App Designer @ App Genie
+[2026-07-15 11:02:20]   [skip-not-relevant] Senior Node.js/AWS Developer @ Foundever
+[2026-07-15 11:02:20]   [skip-blacklist] Software Engineer - LLM (Remote) @ Hired
+[2026-07-15 11:02:20]   [skip-not-relevant] Software Developer - Python (Remote) @ Hire Feed
+[2026-07-15 11:02:20]   [skip-not-relevant] Technical Professional -Completions, Associate - Ankara @ Halliburton
+[2026-07-15 11:02:20]   [skip-blacklist] Node.js Developer (Remote) @ Quik Hire Staffing
+[2026-07-15 11:02:20]   [skip-too-many-applicants] Frontend Developer @ DSALTA (120 applicants)
+[2026-07-15 11:02:20] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-15 11:02:30]   found 7 job card(s) on page
+[2026-07-15 11:02:30]   [skip-blacklist] JavaScript Frontend Developer (Remote) @ Quik Hire Staffing
+[2026-07-15 11:02:30]   [skip-blacklist] Fullstack Developer (React/Node.js) (Remote) @ Hired
+[2026-07-15 11:02:30]   [skip-not-relevant] Backend Developer @ Scorp
+[2026-07-15 11:02:30]   [skip-too-many-applicants] Software Engineer @ Dream Games (200 applicants)
+[2026-07-15 11:02:30]   [skip-not-relevant] Senior AI/LLM Data Scientist in Agentic AI @ TalenTown İnsan Kaynakları - İşe Alım Ajansı
+[2026-07-15 11:02:31]   [skip-too-many-applicants] Software Engineer @ Crs Soft (200 applicants)
+[2026-07-15 11:02:31]   [skip-not-relevant] Unreal Engine Senior Developer @ Misa Games
+[2026-07-15 11:02:31] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 11:02:40]   found 7 job card(s) on page
+[2026-07-15 11:02:40]   [skip-blacklist] UX/UI Designer (Remote) @ Quik Hire Staffing
+[2026-07-15 11:02:40]   [skip-not-relevant] Game presenter ( Bulgaria ) @ Several clients
+[2026-07-15 11:02:40]   [skip-not-relevant] Part-time Sales (Remote) @ Flowmingo AI
+[2026-07-15 11:02:40] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 11:02:48]   found 7 job card(s) on page
+[2026-07-15 11:02:48]   [MATCH] Software Engineer @ Haystack
+[2026-07-15 11:02:49]   [skip-too-many-applicants] Full Stack Engineer @ That Recruitment Company (200 applicants)
+[2026-07-15 11:02:49]   [MATCH] Ingegnere Full Stack @ Webgenesys
+[2026-07-15 11:02:50]   [MATCH] Frontend developer @ Liquid Design
+[2026-07-15 11:02:50]   [skip-not-relevant] Développeur Front Angular (H/F) @ Synchrone Fr
+[2026-07-15 11:02:51]   [MATCH] Frontend Developer @ Hyra
+[2026-07-15 11:02:51]   [MATCH] Full Stack Engineer @ Annapurna
+[2026-07-15 11:02:59] Sent 5 Telegram alert(s).
+[2026-07-15 11:02:59] Sleeping for 9.4 minutes...
+
+[2026-07-15 11:12:24] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-15 11:12:37]   found 7 job card(s) on page
+[2026-07-15 11:12:37]   [skip-not-relevant] Psikolojik Danışman / Rehber Öğretmen @ Maya Okulları
+[2026-07-15 11:12:37]   [skip-not-relevant] Avukat @ Uluca Avukatlık Ortaklığı
+[2026-07-15 11:12:37]   [skip-not-relevant] Generalist -- Business Operations Engineer @ Jobgether
+[2026-07-15 11:12:37] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-15 11:12:46]   found 7 job card(s) on page
+[2026-07-15 11:12:46]   [skip-not-relevant] Yazılım Mühendisi @ GİZLİ
+[2026-07-15 11:12:46] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 11:12:55]   found 7 job card(s) on page
+[2026-07-15 11:12:55]   [skip-blacklist] Motion Graphics Specialist (Remote) @ Quik Hire Staffing
+[2026-07-15 11:12:55] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 11:13:03]   found 7 job card(s) on page
+[2026-07-15 11:13:04]   [MATCH] Full Stack Software Engineer - AI Neobank App (Poland) @ BJAK
+[2026-07-15 11:13:04]   [MATCH] Full Stack developer @ Itconsulting
+[2026-07-15 11:13:09] Sent 2 Telegram alert(s).
+[2026-07-15 11:13:09] Sleeping for 5.7 minutes...
+
+[2026-07-15 11:18:49] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-15 11:18:59]   found 7 job card(s) on page
+[2026-07-15 11:18:59]   [skip-blacklist] Ubuntu User - Remote @ YO IT Consulting
+[2026-07-15 11:18:59] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-15 11:19:09]   found 7 job card(s) on page
+[2026-07-15 11:19:09] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 11:19:18]   found 7 job card(s) on page
+[2026-07-15 11:19:18]   [skip-blacklist] Forward Deployed Engineer (Remote) @ Quik Hire Staffing
+[2026-07-15 11:19:18] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 11:19:26]   found 7 job card(s) on page
+[2026-07-15 11:19:26]   [skip-not-relevant] Typescript Engineer @ TechShack
+[2026-07-15 11:19:26]   [MATCH] Full Stack Engineer @ LanceSoft Europe
+[2026-07-15 11:19:27]   [MATCH] Full Stack Developer @ Haystack
+[2026-07-15 11:19:31] Sent 2 Telegram alert(s).
+[2026-07-15 11:19:31] Sleeping for 19.6 minutes...
+
+[2026-07-15 11:39:07] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-15 11:39:19]   found 7 job card(s) on page
+[2026-07-15 11:39:19]   [MATCH] Embedded Software Engineer @ MAC
+[2026-07-15 11:39:19]   [skip-not-relevant] Lead DevOps Engineer @ saas.group
+[2026-07-15 11:39:19]   [skip-not-relevant] RPA Developer @ Robusta Cognitive Automation
+[2026-07-15 11:39:19] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-15 11:39:28]   found 7 job card(s) on page
+[2026-07-15 11:39:29]   [MATCH] Senior Software Engineer (Remote) @ Hire Feed
+[2026-07-15 11:39:29] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 11:39:38]   found 7 job card(s) on page
+[2026-07-15 11:39:38] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 11:39:46]   found 7 job card(s) on page
+[2026-07-15 11:39:46]   [skip-blacklist] Frontend Developer (React) (Remote) @ Quik Hire Staffing
+[2026-07-15 11:39:46]   [MATCH] Software Engineer, Frontend @ Primer
+[2026-07-15 11:39:47]   [MATCH] Full Stack Developer / Entwickler – BVQ (m/w/d) @ SVA System Vertrieb Alexander GmbH
+[2026-07-15 11:39:47]   [MATCH] Senior Frontend Developer mit Schwerpunkt UX/UI-Design* @ Haeger Consulting GmbH
+[2026-07-15 11:39:48]   [MATCH] Full Stack Developer @ Ubique Systems
+[2026-07-15 11:39:48]   [MATCH] Senior DataOps Engineer / Software Engineer @ Zero to One Search | Recruitment Agency
+[2026-07-15 11:39:48]   [skip-not-relevant] Senior Salesforce Developer @ Capgemini
+[2026-07-15 11:40:00] Sent 7 Telegram alert(s).
+[2026-07-15 11:40:00] Sleeping for 9.8 minutes...
+
+[2026-07-15 11:49:49] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-15 11:50:03]   found 7 job card(s) on page
+[2026-07-15 11:50:03]   [skip-not-relevant] Electric&Electronic Hardware Design Engineer @ Alp Enerji
+[2026-07-15 11:50:03] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-15 11:50:15]   found 7 job card(s) on page
+[2026-07-15 11:50:15] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 11:50:27]   found 7 job card(s) on page
+[2026-07-15 11:50:27]   [skip-not-relevant] Chirurgien Cardiologue interventionnel (H/F) - Djibouti @ Phénicia Conseil
+[2026-07-15 11:50:27] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 11:50:39]   found 7 job card(s) on page
+[2026-07-15 11:50:40]   [MATCH] Senior Full Stack Developer (React/Node.js) @ TechNET IT Recruitment Ltd
+[2026-07-15 11:50:42]   [MATCH] Desarrollador/a Front-end Angular @ PSS Tecnologias de la Informacion
+[2026-07-15 11:50:43]   [MATCH] Frontend Developer @ eGlue
+[2026-07-15 11:50:44]   [MATCH] Software Engineer @ Resistant AI - Fraud Detection
+[2026-07-15 11:50:44]   [MATCH] Full-Stack Engineer - $5.5M-Backed AI Startup (Real Estate) - London £70-110k @ La Fosse
+[2026-07-15 11:50:55] Sent 5 Telegram alert(s).
+[2026-07-15 11:50:55] Sleeping for 16.0 minutes...
+
+[2026-07-15 12:07:04] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-15 12:07:22]   found 7 job card(s) on page
+[2026-07-15 12:07:22]   [skip-not-relevant] Jeoloji Mühendisi @ AKSOYLAR SONDAJ PROJE MÜHENDİSLİK LTD. ŞTİ.
+[2026-07-15 12:07:22] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-15 12:07:34]   found 7 job card(s) on page
+[2026-07-15 12:07:34]   [skip-not-relevant] Back End Developer @ Blueclip
+[2026-07-15 12:07:34] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 12:07:46]   found 7 job card(s) on page
+[2026-07-15 12:07:46]   [skip-blacklist] Web Browsing Analyst (Remote) @ Quik Hire Staffing
+[2026-07-15 12:07:46] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 12:07:55]   found 7 job card(s) on page
+[2026-07-15 12:07:56]   [MATCH] Software Engineer @ Haystack
+[2026-07-15 12:07:57]   [skip-too-many-applicants] Senior Frontend Engineer (all genders) - Storefront @ ABOUT YOU (200 applicants)
+[2026-07-15 12:07:58]   [MATCH] Senior Fullstack Developer (m/w/d) @ Arivo
+[2026-07-15 12:07:58]   [skip-not-relevant] React Native Software Developer @ SoTalent
+[2026-07-15 12:07:59]   [MATCH] Full-Stack-Web-Developer (m/w/d) @ escape GmbH – Digitale Plattformen & Softwareentwicklung
+[2026-07-15 12:08:06] Sent 3 Telegram alert(s).
+[2026-07-15 12:08:06] Sleeping for 5.9 minutes...
+
+[2026-07-15 12:13:58] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-15 12:14:14]   found 7 job card(s) on page
+[2026-07-15 12:14:14]   [skip-blacklist] Frontend Developer (React) (Remote) @ Quik Hire Staffing
+[2026-07-15 12:14:14]   [skip-not-relevant] C Developer (Remote) @ Hire Feed
+[2026-07-15 12:14:14] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-15 12:14:27]   found 7 job card(s) on page
+[2026-07-15 12:14:27]   [skip-not-relevant] Software Architect (Backend - Digital Banking) @ Commencis
+[2026-07-15 12:14:27]   [skip-not-relevant] Python Developer (Remote) @ Hire Feed
+[2026-07-15 12:14:27] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 12:14:40]   found 7 job card(s) on page
+[2026-07-15 12:14:40]   [skip-not-relevant] Carreleur expérimenté-Poste d'expatrié basé à Conakry-Guinée @ Phénicia Conseil
+[2026-07-15 12:14:40] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 12:14:50]   found 7 job card(s) on page
+[2026-07-15 12:14:51]   [skip-too-many-applicants] Senior Frontend Developer – AI @ Intermedia Intelligent Communications (200 applicants)
+[2026-07-15 12:14:52]   [MATCH] Senior Full Stack Engineer (Python) @ Grid Dynamics
+[2026-07-15 12:14:53]   [MATCH] Frontend Developer (Junior) @ Better Placed Ltd - A Sunday Times Top 10 Employer!
+[2026-07-15 12:14:54]   [MATCH] Senior Frontend Engineer (React) @ Jobgether
+[2026-07-15 12:15:00] Sent 3 Telegram alert(s).
+[2026-07-15 12:15:00] Sleeping for 10.2 minutes...
+
+[2026-07-15 12:25:16] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-15 12:25:30]   found 7 job card(s) on page
+[2026-07-15 12:25:31]   [MATCH] Full Stack Engineer Intern @ Mensa Philosophical Circle
+[2026-07-15 12:25:31]   [skip-not-relevant] Datacentre Server Technician @ Equinix
+[2026-07-15 12:25:31]   [skip-not-relevant] Moleküler Genetik Uzmanı (Wet Lab) @ DNA Laboratuvarları
+[2026-07-15 12:25:31] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-15 12:25:43]   found 7 job card(s) on page
+[2026-07-15 12:25:43]   [skip-not-relevant] Backend Engineer @ Migros One
+[2026-07-15 12:25:43] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 12:25:55]   found 7 job card(s) on page
+[2026-07-15 12:25:55]   [skip-not-relevant] Junior DevOps Engineer @ Emerging Travel Group
+[2026-07-15 12:25:55]   [skip-blacklist] .NET Engineer (Remote) @ Quik Hire Staffing
+[2026-07-15 12:25:55]   [skip-not-relevant] Spanish-Speaking Translator @ Mavidenta Clinic
+[2026-07-15 12:25:55] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 12:26:05]   found 7 job card(s) on page
+[2026-07-15 12:26:05]   [MATCH] Full-Stack Developer PHP/Symfony & React/React Native (all genders) @ Finanztip
+[2026-07-15 12:26:06]   [MATCH] Frontend Developer @ Vates Virtualization Management Stack (XCP-ng / Xen Orchestra)
+[2026-07-15 12:26:07]   [MATCH] Senior Frontend Engineer (React) @ Jobgether
+[2026-07-15 12:26:08]   [MATCH] Fullstack Developer (He, She) - Praca zdalna @ Astek
+[2026-07-15 12:26:09]   [MATCH] Senior/ Lead Full-Stack Engineer @ N-iX
+[2026-07-15 12:26:09]   [skip-too-many-applicants] Front-End Software Engineer @ Trimble Inc. (61 applicants)
+[2026-07-15 12:26:21] Sent 6 Telegram alert(s).
+[2026-07-15 12:26:21] Sleeping for 6.6 minutes...
+
+[2026-07-15 12:33:00] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-15 12:33:18]   found 7 job card(s) on page
+[2026-07-15 12:33:18]   [skip-not-relevant] AI Artist - Generative Video & AI Post-Production @ RN Studio
+[2026-07-15 12:33:18]   [skip-not-relevant] Uzman Psikolog @ Psikolojiden
+[2026-07-15 12:33:18]   [skip-not-relevant] Belboy @ Sultanahmet sarayı hotel
+[2026-07-15 12:33:18] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-15 12:33:31]   found 7 job card(s) on page
+[2026-07-15 12:33:31] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 12:33:42]   found 7 job card(s) on page
+[2026-07-15 12:33:42] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 12:33:52]   found 7 job card(s) on page
+[2026-07-15 12:33:53]   [MATCH] Full-Stack / React Native Engineer @ SHIFT Studios
+[2026-07-15 12:33:54]   [MATCH] Senior Full Stack Developer / Senior Full Stack Developerka - Praca zdalna @ Astek
+[2026-07-15 12:33:59] Sent 2 Telegram alert(s).
+[2026-07-15 12:33:59] Sleeping for 8.7 minutes...
+
+[2026-07-15 12:42:40] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-15 12:43:05]   found 7 job card(s) on page
+[2026-07-15 12:43:05]   [skip-not-relevant] BANKING LAWYER - LEADING INTERNATIONAL LAW FIRM - ISTANBUL, - TURKEY @ Cameron Cole International
+[2026-07-15 12:43:05] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-15 12:43:21]   found 7 job card(s) on page
+[2026-07-15 12:43:21]   [skip-not-relevant] Lead AI Engineer @ EPAM Systems
+[2026-07-15 12:43:22]   [skip-too-many-applicants] Principal Software Engineer @ Sezzle (200 applicants)
+[2026-07-15 12:43:22]   [skip-not-relevant] Agentic AI Engineer @ ING Hubs Türkiye
+[2026-07-15 12:43:22] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 12:43:34]   found 7 job card(s) on page
+[2026-07-15 12:43:34] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 12:43:45]   found 7 job card(s) on page
+[2026-07-15 12:43:46]   [MATCH] Senior Full-Stack Engineer (m/w/d) | Startup Environment @ Empion
+[2026-07-15 12:43:46]   [skip-not-relevant] Softwareentwickler/in SPS (m/w/d) @ aixACCT mechatronics GmbH
+[2026-07-15 12:43:47]   [MATCH] Frontend Developer @ Digitech
+[2026-07-15 12:43:52] Sent 2 Telegram alert(s).
+[2026-07-15 12:43:52] Sleeping for 12.5 minutes...
+
+[2026-07-15 12:56:26] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-15 12:56:42]   found 7 job card(s) on page
+[2026-07-15 12:56:42]   [skip-not-relevant] Senior Electrical Design Engineer Data Center @ Arup
+[2026-07-15 12:56:42]   [skip-not-relevant] Junior Videographer (Staj Başvurusu) @ Community Media Agency
+[2026-07-15 12:56:42] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-15 12:56:56]   found 7 job card(s) on page
+[2026-07-15 12:56:56] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 12:57:08]   found 7 job card(s) on page
+[2026-07-15 12:57:08] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 12:57:18]   found 7 job card(s) on page
+[2026-07-15 12:57:19]   [MATCH] Senior Frontend Developer - Angular @ Capaciteam
+[2026-07-15 12:57:20]   [skip-too-many-applicants] Front End Developer @ Charles Tyrwhitt (200 applicants)
+[2026-07-15 12:57:21]   [MATCH] Frontend Developer @ KWAN
+[2026-07-15 12:57:22]   [MATCH] Web Developer @ Michael Page
+[2026-07-15 12:57:22]   [MATCH] Senior Full Stack Web Developer (m/w/d) @ Amadeus Fire
+[2026-07-15 12:57:23]   [MATCH] Frontend Developer @ Fulfilled Talent
+[2026-07-15 12:57:33] Sent 5 Telegram alert(s).
+[2026-07-15 12:57:33] Sleeping for 6.4 minutes...
+
+[2026-07-15 13:03:56] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-15 13:04:11]   found 7 job card(s) on page
+[2026-07-15 13:04:11]   [skip-not-relevant] Food Engineer @ Genepeak Nutrition
+[2026-07-15 13:04:11] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-15 13:04:24]   found 7 job card(s) on page
+[2026-07-15 13:04:24]   [skip-not-relevant] Product Specialist, Games @ Peak
+[2026-07-15 13:04:24] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 13:04:36]   found 7 job card(s) on page
+[2026-07-15 13:04:36] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 13:04:46]   found 7 job card(s) on page
+[2026-07-15 13:04:47]   [MATCH] Sviluppatore front-end @ Adecco
+[2026-07-15 13:04:50] Sent 1 Telegram alert(s).
+[2026-07-15 13:04:50] Sleeping for 17.3 minutes...
+
+[2026-07-15 13:22:11] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-15 13:22:27]   found 7 job card(s) on page
+[2026-07-15 13:22:27]   [skip-blacklist] Node.js Developer (Remote) @ Quik Hire Staffing
+[2026-07-15 13:22:27] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-15 13:22:41]   found 7 job card(s) on page
+[2026-07-15 13:22:42]   [skip-too-many-applicants] Network Software Engineer @ Teltonika (53 applicants)
+[2026-07-15 13:22:42] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 13:22:54]   found 7 job card(s) on page
+[2026-07-15 13:22:54] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 13:23:05]   found 7 job card(s) on page
+[2026-07-15 13:23:06]   [skip-too-many-applicants] Full Stack Engineer (all genders) @ adesso SE (56 applicants)
+[2026-07-15 13:23:07]   [skip-too-many-applicants] Front end Engineer @ Checkout.com (200 applicants)
+[2026-07-15 13:23:08]   [MATCH] Software Engineer/Developer @ STAM S.r.l.
+[2026-07-15 13:23:09]   [MATCH] Desarrollador/a Frontend Angular / React Native @ act digital
+[2026-07-15 13:23:10]   [MATCH] Senior Frontend Developer - Up to £180,000 P/A + Bonus @ Hunter Bond
+[2026-07-15 13:23:10]   [MATCH] Full Stack Software Engineer – Software Systems (m/w/d) @ SPECTRUM AG
+[2026-07-15 13:23:20] Sent 4 Telegram alert(s).
+[2026-07-15 13:23:20] Sleeping for 19.1 minutes...
+
+[2026-07-15 13:42:27] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-15 13:42:42]   found 7 job card(s) on page
+[2026-07-15 13:42:42]   [skip-blacklist] JavaScript Frontend Developer (Remote) @ Quik Hire Staffing
+[2026-07-15 13:42:42]   [skip-blacklist] Visual Designer Graduate @ Jobgether
+[2026-07-15 13:42:42] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-15 13:42:54]   found 7 job card(s) on page
+[2026-07-15 13:42:54] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 13:43:06]   found 7 job card(s) on page
+[2026-07-15 13:43:06] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 13:43:15]   found 7 job card(s) on page
+[2026-07-15 13:43:15]   [skip-not-relevant] Software Developer MES / IIoT (all genders) @ adesso SE
+[2026-07-15 13:43:17]   [MATCH] Frontend Developer @ Socium - Teams Done Differently
+[2026-07-15 13:43:17]   [MATCH] Software Engineer @ FetchJobs.co
+[2026-07-15 13:43:17]   [skip-blacklist] JavaScript Frontend Developer (Remote) @ Quik Hire Staffing
+[2026-07-15 13:43:18]   [MATCH] Software Engineer AI (m/f/d) - Frankfurt @ Code Compass 🧭
+[2026-07-15 13:43:26] Sent 3 Telegram alert(s).
+[2026-07-15 13:43:26] Sleeping for 7.0 minutes...
+
+[2026-07-15 13:50:28] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-15 13:50:43]   found 7 job card(s) on page
+[2026-07-15 13:50:43] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-15 13:50:57]   found 7 job card(s) on page
+[2026-07-15 13:50:57]   [skip-not-relevant] Lead .NET AI Developer @ EPAM Systems
+[2026-07-15 13:50:57]   [skip-not-relevant] SWE Infrastructure Specialist (JS/TS/Python) – Freelance AI Trainer Project @ Meridial Marketplace, by Invisible
+[2026-07-15 13:50:57]   [skip-not-relevant] Senior DevOps Engineer @ Guardian Professional
+[2026-07-15 13:50:57] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 13:51:09]   found 7 job card(s) on page
+[2026-07-15 13:51:09] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 13:51:20]   found 7 job card(s) on page
+[2026-07-15 13:51:21]   [skip-too-many-applicants] Fullstack Entwickler (m/w/d) @ Groundies (83 applicants)
+[2026-07-15 13:51:21]   [skip-not-relevant] Software Developer ServiceNow (all genders) @ adesso SE
+[2026-07-15 13:51:22]   [MATCH] Frontend Developer (React/TypeScript) @ ALTEN Polska
+[2026-07-15 13:51:22]   [skip-not-relevant] RWE Programmer @ Fortrea
+[2026-07-15 13:51:22]   [MATCH] Frontend Developer @ TeamSystem
+[2026-07-15 13:51:24]   [MATCH] Global Web Developer @ LEAP Legal Software
+[2026-07-15 13:51:24]   [skip-too-many-applicants] Senior Full Stack Engineer- Python (m/f/d) @ Flix (73 applicants)
+[2026-07-15 13:51:31] Sent 3 Telegram alert(s).
+[2026-07-15 13:51:31] Sleeping for 15.3 minutes...
+
+[2026-07-15 14:06:51] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-15 14:07:07]   found 7 job card(s) on page
+[2026-07-15 14:07:07]   [skip-not-relevant] Python Backend Developer @ Yuppo
+[2026-07-15 14:07:07]   [skip-not-relevant] Yapısal Tasarım Mühendisi @ SU-YAPI Engineering & Consulting Inc.
+[2026-07-15 14:07:07] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-15 14:07:21]   found 7 job card(s) on page
+[2026-07-15 14:07:21]   [skip-not-relevant] Yazılım Mühendisi @ ICterra Information and Communication Technologies
+[2026-07-15 14:07:21] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 14:07:32]   found 7 job card(s) on page
+[2026-07-15 14:07:32] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 14:07:42]   found 7 job card(s) on page
+[2026-07-15 14:07:43]   [MATCH] Front End Developer - React, Next.js, Javascript @ hackajob
+[2026-07-15 14:07:44]   [skip-too-many-applicants] Senior Frontend Developer (Flutter) @ Siemens Energy (139 applicants)
+[2026-07-15 14:07:45]   [MATCH] Front-end (React) Developer for District GenAI @ Danske Bank
+[2026-07-15 14:07:45]   [skip-not-relevant] Fabric Developer @ Magnit Global
+[2026-07-15 14:07:46]   [MATCH] Software Engineer Kotlin (all genders) @ adesso SE
+[2026-07-15 14:07:53] Sent 3 Telegram alert(s).
+[2026-07-15 14:07:53] Sleeping for 10.1 minutes...
+
+[2026-07-15 14:17:58] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-15 14:18:15]   found 7 job card(s) on page
+[2026-07-15 14:18:15] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-15 14:18:28]   found 7 job card(s) on page
+[2026-07-15 14:18:28]   [skip-not-relevant] Java Developer @ Innovance Consultancy
+[2026-07-15 14:18:28] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 14:18:40]   found 7 job card(s) on page
+[2026-07-15 14:18:40] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 14:18:51]   found 7 job card(s) on page
+[2026-07-15 14:18:52]   [MATCH] Full Stack Engineer @ TechTree
+[2026-07-15 14:18:53]   [MATCH] (Senior) Application Software Engineer (m/f/d) @ RobCo
+[2026-07-15 14:18:54]   [MATCH] Senior Frontend Developer - Angular (m/f) @ Digacon
+[2026-07-15 14:18:54]   [skip-too-many-applicants] Front End Developer – Angular @ NTT DATA Europe & Latam (200 applicants)
+[2026-07-15 14:18:55]   [skip-too-many-applicants] Fullstack Developer (m/f/d) System Modernization & Strategic Delivery @ Primion (200 applicants)
+[2026-07-15 14:18:56]   [MATCH] Frontend Developer @ Opus Recruitment Solutions
+[2026-07-15 14:19:06] Sent 4 Telegram alert(s).
+[2026-07-15 14:19:06] Sleeping for 17.4 minutes...
+
+[2026-07-15 14:36:30] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true
+[2026-07-15 14:36:44]   found 7 job card(s) on page
+[2026-07-15 14:36:44]   [skip-not-relevant] Yazılım Mühendisi @ MS SPEKTRAL
+[2026-07-15 14:36:44] Checking: https://www.linkedin.com/jobs/collections/recommended/
+[2026-07-15 14:36:57]   found 7 job card(s) on page
+[2026-07-15 14:36:57]   [skip-not-relevant] Senior Marketing System Integrations Specialist @ EPAM Systems
+[2026-07-15 14:36:57]   [skip-not-relevant] Chapter Lead AI/LLM Data Scientist in Agentic AI @ ING Hubs Türkiye
+[2026-07-15 14:36:57]   [skip-not-relevant] Senior Data Engineer @ RE Partners
+[2026-07-15 14:36:57] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4437600794&distance=25.0&f_TPR=r86400&geoId=102424322&keywords=frontend&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 14:37:09]   found 7 job card(s) on page
+[2026-07-15 14:37:09]   [skip-not-relevant] Game Developer Intern - IOS @ GOATECH
+[2026-07-15 14:37:09]   [skip-not-relevant] Online Eğitim ve Satış Danışmanı | Uzaktan Çalışma + Sabit Ücret + Prim @ Kodland
+[2026-07-15 14:37:09] Checking: https://www.linkedin.com/jobs/search/?currentJobId=4440584581&distance=25.0&f_T=3172%2C25201%2C17265%2C9%2C100&f_TPR=r86400&f_WT=1%2C2%2C3&geoId=100506914&keywords=frontend%20developer&origin=JOB_SEARCH_PAGE_JOB_FILTER&sortBy=DD
+[2026-07-15 14:37:20]   found 7 job card(s) on page
+[2026-07-15 14:37:21]   [MATCH] Frontend Developer @ Infinity Quest
+[2026-07-15 14:37:22]   [MATCH] Front End Developers - Angular @ SingularLogic
+[2026-07-15 14:37:23]   [MATCH] (Senior) Frontend Entwickler (m/w/d) | 75.000 € - 95.000 € Jahresgehalt @ Ines Scholz Steuerberatungsgesellschaft mbH
+[2026-07-15 14:37:23]   [MATCH] Full Stack Engineer @ Newpage Solutions
+[2026-07-15 14:37:23]   [skip-blacklist] Front-end Developer @ lingohub GmbH @ DEVjobs
+[2026-07-15 14:37:25]   [MATCH] Senior Full-stack Software Engineer (Nest.js/Node.js + React) @ Software Mind
+[2026-07-15 14:37:25]   [MATCH] (Senior) Frontend Entwickler (m/w/d) @ web-netz GmbH
+[2026-07-15 14:37:37] Sent 6 Telegram alert(s).
+[2026-07-15 14:37:37] Sleeping for 15.6 minutes...
+
