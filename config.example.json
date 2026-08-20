@@ -1,0 +1,68 @@
+{
+  "check_interval_minutes_min": 30,
+  "check_interval_minutes_max": 45,
+  "max_jobs_per_search_url": 30,
+  "max_applicants": 100,
+
+  "search_urls": [
+    "https://www.linkedin.com/jobs/search/?keywords=frontend&f_TPR=r86400&f_WT=2&sortBy=DD"
+  ],
+
+  "_comment_title_keywords": "A job must match at least ONE of these in its TITLE to be considered relevant",
+  "title_keywords": [
+    "frontend",
+    "front-end",
+    "front end",
+    "full stack",
+    "fullstack",
+    "full-stack",
+    "react developer",
+    "react.js developer",
+    "next.js developer",
+    "nextjs developer",
+    "javascript developer",
+    "typescript developer",
+    "software engineer",
+    "web developer"
+  ],
+
+  "_comment_skill_keywords": "Bonus keywords checked in the job description (if fetchable). Not required, just logged/used for scoring.",
+  "skill_keywords": [
+    "react", "next.js", "nextjs", "node.js", "nodejs", "typescript",
+    "javascript", "express", "mongodb", "sql", "redis", "rest api",
+    "docker", "playwright", "ci/cd"
+  ],
+
+  "_comment_blacklist": "Case-insensitive substring match against the company name. Job is skipped if any entry matches.",
+  "blacklisted_companies": [
+    "speechify",
+    "tether.io",
+    "tether",
+    "hired",
+    "micro1",
+    "hired feed",
+    "toptal",
+    "crossover",
+    "pulsemedianl",
+    "devjobs",
+    "mercor",
+    "braintrust",
+    "bruntwork",
+    "virtusa",
+    "talentmate",
+    "paraminfo",
+    "keystone",
+    "joveo",
+    "quik",
+    "twine",
+    "proxify",
+    "taskify",
+    "referral",
+    "crossing work"
+  ],
+
+  
+  "headless": true,
+  "fetch_full_description": true,
+  "save_debug_html": false
+}

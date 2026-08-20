@@ -1,3 +1,13 @@
+<<<<<<< HEAD
+=======
+config.json
+job_monitor.log
+seen_jobs.json
+monitor.log
+storage_state.json
+debug_last_page.html
+
+>>>>>>> dev
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -47,6 +57,10 @@ nosetests.xml
 coverage.xml
 *.cover
 *.py.cover
+<<<<<<< HEAD
+=======
+*.lcov
+>>>>>>> dev
 .hypothesis/
 .pytest_cache/
 cover/
@@ -122,13 +136,22 @@ ipython_config.py
 # pixi.lock
 #   Pixi creates a virtual environment in the .pixi directory, just like venv module creates one
 #   in the .venv directory. It is recommended not to include this directory in version control.
+<<<<<<< HEAD
 .pixi
+=======
+.pixi/*
+!.pixi/config.toml
+>>>>>>> dev
 
 # PEP 582; used by e.g. github.com/David-OConnor/pyflow and github.com/pdm-project/pdm
 __pypackages__/
 
 # Celery stuff
+<<<<<<< HEAD
 celerybeat-schedule
+=======
+celerybeat-schedule*
+>>>>>>> dev
 celerybeat.pid
 
 # Redis
@@ -215,4 +238,8 @@ marimo/_lsp/
 __marimo__/
 
 # Streamlit
+<<<<<<< HEAD
 .streamlit/secrets.toml
+=======
+.streamlit/secrets.toml
+>>>>>>> dev
