@@ -20,6 +20,7 @@ Notes:
       reasonable (30 min is fine) to avoid unnecessary load/rate limiting.
 """
 import json
+import os
 import random
 import re
 import time
@@ -59,7 +60,20 @@ def load_config() -> dict:
             "and fill in your Telegram bot token, chat id, and search URLs."
         )
     with open(CONFIG_FILE, "r", encoding="utf-8") as f:
-        return json.load(f)
+        config = json.load(f)
+
+    config["telegram_bot_token"] = os.environ.get(
+        "LINKEDIN_MONITOR_TELEGRAM_BOT_TOKEN", ""
+    ).strip()
+    config["telegram_chat_id"] = os.environ.get(
+        "LINKEDIN_MONITOR_TELEGRAM_CHAT_ID", ""
+    ).strip()
+    if not config["telegram_bot_token"] or not config["telegram_chat_id"]:
+        raise ValueError(
+            "Set LINKEDIN_MONITOR_TELEGRAM_BOT_TOKEN and "
+            "LINKEDIN_MONITOR_TELEGRAM_CHAT_ID before running."
+        )
+    return config
 
 
 def load_seen_jobs() -> dict:
@@ -226,7 +240,7 @@ def extract_job_cards(page, max_jobs: int) -> list:
     return results
 
 
-def check_search_url(page, url: str, max_jobs: int) -> list:
+def check_search_url(page, url: str, max_jobs: int, save_debug_html: bool = False) -> list:
     log(f"Checking: {url}")
     try:
         page.goto(url, wait_until="domcontentloaded", timeout=45000)
@@ -234,11 +248,11 @@ def check_search_url(page, url: str, max_jobs: int) -> list:
     except PlaywrightTimeoutError:
         log("  [warn] page load timed out, continuing with whatever loaded")
 
-    # Dump page for debugging if something looks wrong later.
-    try:
-        (BASE_DIR / "debug_last_page.html").write_text(page.content(), encoding="utf-8")
-    except Exception:
-        pass
+    if save_debug_html:
+        try:
+            (BASE_DIR / "debug_last_page.html").write_text(page.content(), encoding="utf-8")
+        except Exception:
+            pass
 
     jobs = extract_job_cards(page, max_jobs)
     log(f"  found {len(jobs)} job card(s) on page")
@@ -264,7 +278,12 @@ def run_check_cycle(config: dict):
 
         for url in config["search_urls"]:
             try:
-                jobs = check_search_url(page, url, config.get("max_jobs_per_search_url", 25))
+                jobs = check_search_url(
+                    page,
+                    url,
+                    config.get("max_jobs_per_search_url", 25),
+                    config.get("save_debug_html", False),
+                )
             except Exception as e:
                 log(f"  [error] failed checking {url}: {e}")
                 traceback.print_exc()

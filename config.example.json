@@ -1,11 +1,11 @@
 {
-  "telegram_bot_token": "PUT_YOUR_TELEGRAM_BOT_TOKEN_HERE",
-  "telegram_chat_id": "PUT_YOUR_TELEGRAM_CHAT_ID_HERE",
+  "telegram_bot_token": "",
+  "telegram_chat_id": "",
 
   "check_interval_minutes": 30,
 
   "search_urls": [
-    "https://www.linkedin.com/jobs/search/?currentJobId=4333113694&f_TPR=r86400&geoId=102105699&keywords=next%20js&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&sortBy=DD&spellCorrectionEnabled=true"
+    "https://www.linkedin.com/jobs/search/?keywords=frontend&f_TPR=r86400&f_WT=2&sortBy=DD"
   ],
 
   "_comment_title_keywords": "A job must match at least ONE of these in its TITLE to be considered relevant",
@@ -63,5 +63,6 @@
 
   "max_jobs_per_search_url": 25,
   "headless": true,
-  "fetch_full_description": true
+  "fetch_full_description": true,
+  "save_debug_html": false
 }

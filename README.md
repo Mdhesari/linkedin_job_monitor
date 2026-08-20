@@ -57,9 +57,18 @@ terminal to work with this project.
 copy config.example.json config.json
 ```
 
-Open `config.json` and fill in:
-- `telegram_bot_token`
-- `telegram_chat_id`
+Set the Telegram credentials as environment variables. Do not put them in a
+public repository or commit them to `config.json`:
+
+```
+$env:LINKEDIN_MONITOR_TELEGRAM_BOT_TOKEN = "your-bot-token"
+$env:LINKEDIN_MONITOR_TELEGRAM_CHAT_ID = "your-chat-id"
+```
+
+The monitor reads these variables at startup. `config.json` is intentionally
+ignored by Git and should contain only your local search and filtering settings.
+
+In `config.json`, configure:
 - `search_urls`: paste any LinkedIn job search URLs you want monitored
   (you can add more than one — different keywords, locations, etc.)
 
@@ -108,9 +117,9 @@ running.
 ## Troubleshooting
 
 - **No jobs found / 0 job cards detected**: LinkedIn changed its page
-  layout. Open `debug_last_page.html` (written after each check) in a
-  browser and inspect the job card markup, then update the selectors
-  in `extract_job_cards()` in `job_monitor.py`.
+   layout. Set `save_debug_html` to `true` temporarily, open the generated
+   `debug_last_page.html` locally, then update the selectors in
+   `extract_job_cards()` in `job_monitor.py`. Never commit that dump.
 - **Logged out / security checkpoint**: re-run `python linkedin_login.py`.
 - **No Telegram messages arrive**: double check the bot token/chat id,
   and make sure you've sent the bot at least one message first (bots
