@@ -35,6 +35,18 @@
 
   "_comment_blacklist": "Case-insensitive substring match against the company name. Job is skipped if any entry matches.",
   "blacklisted_companies": [
+    "Jobs Ai",
+    "SiiRA",
+    "Mindrift",
+    "hackajob",
+    "Hire Feed",
+    "Haystack",
+    "Jobgether",
+    "Founderr",
+    "Alignerr",
+    "YO IT Consulting",
+    "Shipday", 
+    "Turing",
     "speechify",
     "tether.io",
     "tether",
@@ -58,7 +70,8 @@
     "proxify",
     "taskify",
     "referral",
-    "crossing work"
+    "crossing work",
+    "Crossing Hurdles"
   ],
 
   

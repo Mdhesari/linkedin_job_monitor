@@ -8,19 +8,28 @@ or show a security check.
 
 ## 1. Install
 
-Use Python 3.11 or 3.12. Open PowerShell in the project folder and run:
+Use Python 3.11 or 3.12. Open PowerShell in the project folder and run the following commands in order:
 
 ```powershell
 py -3.12 -m venv .venv
-.\.venv\Scripts\Activate.ps1
+```
+
+```powershell
+.\.venv\Scripts\activate
+```
+
+```powershell
 python -m pip install -r requirements.txt
+```
+
+```powershell
 playwright install chromium
 ```
 
-Activate the environment again whenever you open a new terminal:
+Remember to always activate the environment again whenever you open a new terminal:
 
 ```powershell
-.\.venv\Scripts\Activate.ps1
+.\.venv\Scripts\activate
 ```
 
 ## 2. Create local config
@@ -70,7 +79,7 @@ python linkedin_login.py
 ```
 
 Log in manually in the browser window. Complete any verification or 2FA,
-return to the terminal, and press ENTER. The script creates
+return to the terminal, and __press ENTER__. The script creates
 `storage_state.json`, which contains your LinkedIn session. Keep it private.
 
 Run `python linkedin_login.py` again if LinkedIn logs you out.
