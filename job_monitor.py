@@ -30,11 +30,13 @@ from pathlib import Path
 
 import requests
 from bs4 import BeautifulSoup
+from dotenv import load_dotenv
 from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeoutError
 
 from telegram_alert import send_telegram_message, format_job_message
 
 BASE_DIR = Path(__file__).parent
+load_dotenv(BASE_DIR / ".env")
 CONFIG_FILE = BASE_DIR / "config.json"
 STORAGE_STATE_FILE = BASE_DIR / "storage_state.json"
 SEEN_JOBS_FILE = BASE_DIR / "seen_jobs.json"

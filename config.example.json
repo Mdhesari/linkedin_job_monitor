@@ -1,8 +1,8 @@
 {
-  "telegram_bot_token": "",
-  "telegram_chat_id": "",
-
-  "check_interval_minutes": 30,
+  "check_interval_minutes_min": 30,
+  "check_interval_minutes_max": 45,
+  "max_jobs_per_search_url": 30,
+  "max_applicants": 100,
 
   "search_urls": [
     "https://www.linkedin.com/jobs/search/?keywords=frontend&f_TPR=r86400&f_WT=2&sortBy=DD"
@@ -61,7 +61,7 @@
     "crossing work"
   ],
 
-  "max_jobs_per_search_url": 25,
+  
   "headless": true,
   "fetch_full_description": true,
   "save_debug_html": false
